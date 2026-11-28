@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-28T14:03:17.450842+00:00",
+  "updated_at": "2026-11-28T21:41:04.830873+00:00",
   "posts": [
+    {
+      "id": 2777,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+      "title_ru": "Нетаньяху предлагает своему сопернику Эйзенкоту стать первым премьер-министром в рамках ротации",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2776,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "title_ru": "Украина ограничивает освещение последствий российских ударов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2775,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
+      "title_ru": "«Пакман» французской президентской гонки",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-28 21:41:04"
+    },
+    {
+      "id": 2774,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+      "title_ru": "Франция и еще семь стран призывают провести выборы в Палестине в начале 2027 года",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-28 21:41:04"
+    },
+    {
+      "id": 2773,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 28 ноября 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2772,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+      "title_ru": "Нетаньяху и Эйзенкот договорились встретиться в воскресенье для переговоров о коалиции",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 2771,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Южная Корея призывает жителей островов укрыться в убежищах в связи с приближением российских военных самолетов к ее воздушному пространству",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2717,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/24/migrant-caravans-head-north-through-mexico-towards-us-border",
-      "title_ru": "Караваны мигрантов направляются на север через Мексику к границе с США",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2716,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/24/italy-develops-ambitious-business-with-strategic-partner-azerbaijan-tajani-tells-euronews",
-      "title_ru": "Таяни в интервью Euronews: Италия развивает «амбициозный» бизнес со своим «стратегическим партнером» Азербайджаном",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2715,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/24/latest-news-bulletin-november-24th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 24 ноября 2026 г. – Вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2714,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/24/indonesia-names-former-police-chief-as-treason-suspect-in-presidential-wiretapping-case",
-      "title_ru": "Индонезия объявила бывшего начальника полиции подозреваемым в государственной измене по делу о прослушивании телефонных разговоров президента",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2713,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/24/at-least-24-injured-after-car-bomb-detonates-in-central-colombia",
-      "title_ru": "По меньшей мере 24 человека получили ранения в результате взрыва заминированного автомобиля в центральной части Колумбии",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-24 20:23:05"
-    },
-    {
-      "id": 2712,
-      "source": "Council of the EU",
-      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/special-european-council-of-26-27-november-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
-      "title_ru": "Внеочередное заседание Европейского совета 26–27 ноября 2026 года — Пригласительное письмо Председателя Антониу Кошты членам Европейского совета",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-24 09:43:48"
     }
   ]
 }
