@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-29T11:03:21.992662+00:00",
+  "updated_at": "2026-11-29T19:10:01.649650+00:00",
   "posts": [
+    {
+      "id": 2785,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
+      "title_ru": "Испания массово голосует за правых, предвкушая конец эпохи Санчеса",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-29 19:10:01"
+    },
+    {
+      "id": 2784,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+      "title_ru": "Пакистан направит войска в Саудовскую Аравию для усиления обороны",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-29 19:10:01"
+    },
+    {
+      "id": 2783,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
+      "title_ru": "В Дамаске, Сирия, превращают обломки, оставшиеся после войны, в произведения искусства и символы надежды",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-29 19:10:00"
+    },
+    {
+      "id": 2782,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
+      "title_ru": "После встречи с Нетаньяху Эйзенкот из Израиля преуменьшает вероятность создания правительства национального единства",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-29 19:10:00"
+    },
+    {
+      "id": 2781,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+      "title_ru": "Встреча Нетаньяху и Эйзенкота завершилась без договоренности о формировании нового правительства",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2780,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 29 ноября 2026 г. – Вечер",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
     {
       "id": 2779,
       "source": "DW",
@@ -430,54 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/11/25/us-tells-citizens-to-leave-iran-warns-hostilities-could-escalate-fast",
       "title_ru": "США призывают своих граждан покинуть Иран и предупреждают о возможности быстрого обострения конфликта",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2725,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/25/latest-news-bulletin-november-25th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 25 ноября 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-25 13:35:44"
-    },
-    {
-      "id": 2724,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/25/haftar-visits-ankara-as-erdogan-prepares-first-libya-trip-in-15-years",
-      "title_ru": "Хафтар посещает Анкару, а Эрдоган готовится к первой за 15 лет поездке в Ливию",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-25 13:35:43"
-    },
-    {
-      "id": 2723,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump",
-      "title_ru": "«Услуга за услугу»: Nvidia слишком велика, чтобы обанкротиться, или «слишком близка к личным интересам окружения Трампа»?",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2722,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261124-tech-executives-investment-in-trump-clearly-paying-off-as-huang-reinstated-at-nvidia",
-      "title_ru": "Инвестиции руководителей технологических компаний в Трампа «очевидно окупаются», поскольку Хуан вернулся в Nvidia",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2721,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/sport/20261124-champions-league-real-madrid-thrash-psv-5-1-in-comeback-win-as-manchester-city-held-by-napoli",
-      "title_ru": "Лига чемпионов: «Реал Мадрид» разгромил ПСВ со счетом 5:1, а «Манчестер Сити» сыграл вничью с «Наполи»",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2720,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261124-new-york-jury-convicts-huawei-of-stealing-trade-secrets",
-      "title_ru": "Присяжные в Нью-Йорке признали Huawei виновной в краже коммерческой тайны",
       "status": "expired",
       "published_to_telegram_at": null
     }
