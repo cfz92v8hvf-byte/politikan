@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-30T10:30:15.217740+00:00",
+  "updated_at": "2026-11-30T23:37:39.370253+00:00",
   "posts": [
+    {
+      "id": 2803,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+      "title_ru": "Представители Совета мира проинформировали Трампа о том, что Израиль одобрил размещение иностранных миротворцев в Газе",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2802,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+      "title_ru": "Число умерших от лихорадки Эбола в ДР Конго превысило 6000 человек",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2801,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+      "title_ru": "Канцлер Германии Мерц предостерегает Украину от расширения войны с Россией",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-30 23:37:39"
+    },
+    {
+      "id": 2800,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
+      "title_ru": "Реализация отказа Ле Пен от поддержки Украины может вызвать «эффект домино» в Европе, считает аналитик",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-30 23:37:38"
+    },
+    {
+      "id": 2799,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
+      "title_ru": "По словам эксперта, программа репатриации Vox может вызвать определенную напряженность в переговорах о коалиции с Народной партией",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-30 23:37:38"
+    },
+    {
+      "id": 2798,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+      "title_ru": "Иранскую блогершу приговорили к смертной казни за фото ракетного удара",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-30 23:37:38"
+    },
     {
       "id": 2797,
       "source": "France 24",
@@ -22,7 +70,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
       "title_ru": "Консерваторы Испании празднуют победу на выборах в Мадриде",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -432,54 +480,6 @@
       "title_ru": "По данным BBC, Великобритания тайно отправила беженца из Шри-Ланки в Эсватини",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2743,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/26/latest-news-bulletin-november-26th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 26 ноября 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2742,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/26/flames-and-thick-smoke-billow-from-bangkok-oil-facility-after-massive-explosion",
-      "title_ru": "Пламя и густой дым поднимаются над нефтеперерабатывающим заводом в Бангкоке после мощного взрыва",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 14:20:30"
-    },
-    {
-      "id": 2741,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/26/tui-boss-wants-eu-to-cut-bureaucracy-attract-talent-and-expand-green-energy",
-      "title_ru": "Глава TUI призывает ЕС сократить бюрократию, привлечь талантливых специалистов и расширить использование экологически чистой энергии",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 14:20:30"
-    },
-    {
-      "id": 2740,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/26/judges-in-netanyahu-corruption-trial-urges-dropping-key-charges",
-      "title_ru": "Судьи по делу о коррупции Нетаньяху призывают снять основные обвинения",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 14:20:29"
-    },
-    {
-      "id": 2739,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/26/russia-launches-ballistic-missile-and-drone-barrage-on-ukraine-killing-at-least-three",
-      "title_ru": "Россия нанесла удар баллистическими ракетами и беспилотниками по Украине, в результате которого погибли по меньшей мере три человека",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 14:20:29"
-    },
-    {
-      "id": 2738,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/extreme-weather-threatens-thanksgiving-festivities-in-us/a-80055880?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Экстремальные погодные условия угрожают празднованию Дня благодарения в США",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 04:32:31"
     }
   ]
 }
