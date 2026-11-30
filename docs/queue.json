@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-29T19:10:01.649650+00:00",
+  "updated_at": "2026-11-30T01:25:47.020882+00:00",
   "posts": [
+    {
+      "id": 2791,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+      "title_ru": "Израиль разрешает экспериментальное развертывание сил по стабилизации обстановки в Газе с целью «разоружить ХАМАС»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2790,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+      "title_ru": "🔴 Выборы в Испании в прямом эфире: правые партии на пути к получению парламентского большинства и завершению эры Санчеса",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2789,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+      "title_ru": "У испанского премьера Санчеса наконец закончились политические жизни после того, как его последняя авантюра не принесла желаемых результатов",
+      "status": "published",
+      "published_to_telegram_at": "2026-11-30 01:25:46"
+    },
+    {
+      "id": 2788,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+      "title_ru": "Дутерте о судебном разбирательстве в МУС по делу об убийствах в ходе войны с наркотиками на Филиппинах",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2787,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
+      "title_ru": "Украина: в результате смертоносных ударов пострадали жилые дома в Запорожье и Одессе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2786,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+      "title_ru": "Албания: второй день продолжаются столкновения, протестующие требуют отставки премьер-министра",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 2785,
       "source": "France 24",
@@ -46,7 +94,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
       "title_ru": "Последний выпуск новостей | 29 ноября 2026 г. – Вечер",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -430,54 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/11/25/latest-news-bulletin-november-25th-2026-evening",
       "title_ru": "Последний выпуск новостей | 25 ноября 2026 г. – Вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2731,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/25/europe-tonight-russia-reportedly-prepares-nuclear-satellite-launch",
-      "title_ru": "Europe Tonight: По сообщениям, Россия готовится к запуску ядерного спутника",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2730,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/25/at-least-30-killed-in-highway-fire-in-cairo-district",
-      "title_ru": "По меньшей мере 30 человек погибли в результате пожара на шоссе в районе Каира",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-25 22:49:29"
-    },
-    {
-      "id": 2729,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261125-israeli-mps-advance-bill-for-inquiry-into-security-failings-that-led-to-october-7-hamas-attack",
-      "title_ru": "Израильские депутаты продвигают законопроект о расследовании просчетов в сфере безопасности, которые привели к нападению ХАМАС 7 октября",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-25 13:35:43"
-    },
-    {
-      "id": 2728,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261125-us-army-to-detonate-stockpile-of-unstable-bomb-making-chemicals-in-iowa",
-      "title_ru": "Армия США собирается взорвать склад с нестабильными химикатами для изготовления бомб в Айове",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-25 13:35:42"
-    },
-    {
-      "id": 2727,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/25/protesters-rally-outside-european-parliament-against-pesticide-bill",
-      "title_ru": "Протестующие проводят митинг у здания Европейского парламента против законопроекта о пестицидах",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2726,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/25/us-tells-citizens-to-leave-iran-warns-hostilities-could-escalate-fast",
-      "title_ru": "США призывают своих граждан покинуть Иран и предупреждают о возможности быстрого обострения конфликта",
       "status": "expired",
       "published_to_telegram_at": null
     }
