@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-01T12:19:11.320237+00:00",
+  "updated_at": "2026-12-02T10:59:51.850056+00:00",
   "posts": [
+    {
+      "id": 2815,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
+      "title_ru": "Рубио направляется в НАТО на фоне растущего недовольства тем, как США справляются с войной в Украине",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-02 10:59:51"
+    },
+    {
+      "id": 2814,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+      "title_ru": "Пентагон обвиняет Китай в испытании космического оружия",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-02 10:59:51"
+    },
+    {
+      "id": 2813,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
+      "title_ru": "Последний выпуск новостей | 2 декабря 2026 г. – Утро",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2812,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing",
+      "title_ru": "Си Цзиньпин расстилает красную ковровую дорожку для Ким Чен Ына в Пекине",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2811,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
+      "title_ru": "«Можете по нему ходить?»: Президент Азербайджана Алиев подарил Трампу ковер с изображением его лица",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2810,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+      "title_ru": "По данным расследования, проведенного армией, иранский беспилотник, убивший шестерых солдат в Кувейте, прошел незамеченным через систему противовоздушной обороны США",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-02 10:59:51"
+    },
     {
       "id": 2809,
       "source": "Euronews",
@@ -14,7 +62,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
       "title_ru": "Израильские поселенцы подожгли церкви и автомобиль священника на оккупированном Западном берегу",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -432,54 +480,6 @@
       "title_ru": "Иран отрицает свою причастность к атаке беспилотника в Кувейте, в результате которой погибли двое итальянцев",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2755,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace",
-      "title_ru": "Истребители НАТО подняты в воздух после кратковременного вторжения беспилотника в воздушное пространство Латвии",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2754,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 27 ноября 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2753,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/video-captures-king-tide-sweeping-man-and-dog-into-the-sea",
-      "title_ru": "На видео запечатлено, как приливная волна уносит в море мужчину и собаку",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 15:13:25"
-    },
-    {
-      "id": 2752,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
-      "title_ru": "По словам Киева, Северная Корея прекратила военную помощь России из-за спора с Сеулом",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 15:13:25"
-    },
-    {
-      "id": 2751,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
-      "title_ru": "Саммит ЕС по бюджету провалился из-за спора о деньгах, который выявил разногласия по поводу стратегических задач Европы",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 15:13:24"
-    },
-    {
-      "id": 2750,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/nigeria-faces-rising-election-violence-in-run-up-to-vote",
-      "title_ru": "В преддверии выборов в Нигерии растет уровень насилия",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-26 23:13:46"
     }
   ]
 }
