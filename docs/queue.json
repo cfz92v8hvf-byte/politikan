@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-02T10:59:51.850056+00:00",
+  "updated_at": "2026-12-03T13:15:29.666449+00:00",
   "posts": [
+    {
+      "id": 2821,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry",
+      "title_ru": "Главный юрист Nvidia противоречит показаниям Хуана в ходе расширяющегося расследования",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-03 13:15:29"
+    },
+    {
+      "id": 2820,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
+      "title_ru": "FRANCE 24 исполняется 20 лет: InfoMigrants — новости о миграции для борьбы с дезинформацией",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-03 13:15:28"
+    },
+    {
+      "id": 2819,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+      "title_ru": "Министр внутренних дел Венесууэлы говорит: «Пусть приезжает», — в то время как лидер оппозиции Гонсалес готовится вернуться из изгнания",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2818,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
+      "title_ru": "Верховный суд Ирана оставил в силе смертный приговор 22-летнему рэперу Мехнаму Навабу Сафави",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2817,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/03/echr-rules-russia-responsible-for-disappearance-of-10-ukrainian-children-from-crimea",
+      "title_ru": "ЕСПЧ признал Россию ответственной за исчезновение 10 украинских детей из Крыма",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2816,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-midday",
+      "title_ru": "Последний выпуск новостей | 3 декабря 2026 г. – полдень",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-03 13:15:29"
+    },
     {
       "id": 2815,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Выборы в Испании: «Правые избиратели чрезвычайно активны, левые — недостаточно»",
       "status": "published",
       "published_to_telegram_at": "2026-11-27 23:31:26"
-    },
-    {
-      "id": 2761,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-      "title_ru": "Украина предлагает прекратить огонь в Черном море и ожидает ответа России",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 23:31:25"
-    },
-    {
-      "id": 2760,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
-      "title_ru": "Уганда выведет войска из ДР Конго",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 23:31:24"
-    },
-    {
-      "id": 2759,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/relatives-say-jailed-iranian-twins-beaten-and-tortured-one-faces-execution",
-      "title_ru": "Родственники утверждают, что заключенных в тюрьму иранских близнецов избивали и пытали, а одному из них грозит смертная казнь",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2758,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks",
-      "title_ru": "Гражданские общества Азербайджана и Армении стремятся к «новой истории» в рамках нового раунда мирных переговоров",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2757,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v",
-      "title_ru": "Эстония закроет границу с Россией, чтобы «обезопасить Европу», заявил министр иностранных дел во время визита в Баку",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2756,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians",
-      "title_ru": "Иран отрицает свою причастность к атаке беспилотника в Кувейте, в результате которой погибли двое итальянцев",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
