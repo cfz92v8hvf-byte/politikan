@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-03T13:15:29.666449+00:00",
+  "updated_at": "2026-12-04T08:19:02.849375+00:00",
   "posts": [
+    {
+      "id": 2826,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Новости Индии: Моди назвал введение квот для женщин «важной вехой»",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 08:19:02"
+    },
+    {
+      "id": 2825,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Станет ли дипломат из ОАЭ, обвиняемый в отрицании военных преступлений, следующим руководителем ООН?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 08:18:59"
+    },
+    {
+      "id": 2824,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "title_ru": "Лидер венесуэльской оппозиции Гонсалес Уррутия возвращается домой из изгнания",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2823,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+      "title_ru": "Онлайн-трансляция: Франция вызвала российского посла в связи с «поддельной» стенограммой телефонного разговора Макрона и Бернхема",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 08:19:02"
+    },
+    {
+      "id": 2822,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 4 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 08:19:02"
+    },
     {
       "id": 2821,
       "source": "France 24",
@@ -440,46 +480,6 @@
       "title_ru": "Военные США отрицают наличие каких-либо проблем с вычислительной платформой после сообщения о взломе",
       "status": "published",
       "published_to_telegram_at": "2026-11-28 14:03:17"
-    },
-    {
-      "id": 2766,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
-      "title_ru": "OpenAI и Apple обвиняют друг друга в краже коммерческой тайны, OpenAI подает встречный иск",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-28 14:03:16"
-    },
-    {
-      "id": 2765,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "США выводят из строя судно в Оманском заливе, находящееся в иранской блокаде",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2764,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Санчес обращается с последним призывом к избирателям перед выборами в Испании",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2763,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/polls-open-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "В Тайване открылись избирательные участки для проведения местных выборов, за которыми пристально следят",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-28 04:55:11"
-    },
-    {
-      "id": 2762,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261127-spanish-elections-right-wing-voters-extremely-mobilised-left-wing-voters-not-mobilised-enough",
-      "title_ru": "Выборы в Испании: «Правые избиратели чрезвычайно активны, левые — недостаточно»",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-27 23:31:26"
     }
   ]
 }
