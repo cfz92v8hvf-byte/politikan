@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-04T08:19:02.849375+00:00",
+  "updated_at": "2026-12-04T17:09:37.998518+00:00",
   "posts": [
+    {
+      "id": 2832,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
+      "title_ru": "20 лет Румынии в ЕС: незавершенный европейский путь (часть 1)",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 17:09:37"
+    },
+    {
+      "id": 2831,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
+      "title_ru": "На фотографии видно оборудование Starlink в рядах Корпуса стражей Исламской революции Ирана",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 17:09:37"
+    },
+    {
+      "id": 2830,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
+      "title_ru": "На Дохинском форуме 2026 года будут обсуждаться мировые кризисы в условиях, когда война в Иране меняет ситуацию в Персидском заливе и на Ближнем Востоке",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2829,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
+      "title_ru": "Трамп говорит, что не хочет «потерять» генерального директора Nvidia Дженсена Хуанга",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2828,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+      "title_ru": "Айзенкот обещает, что на следующей неделе в Израиле будет сформировано новое правительство без Нетаньяху",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 17:09:25"
+    },
+    {
+      "id": 2827,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 4 декабря 2026 г. – вечер",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-04 17:09:25"
+    },
     {
       "id": 2826,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Последний выпуск новостей | 28 ноября 2026 г. – Вечер",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2772,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-      "title_ru": "Нетаньяху и Эйзенкот договорились встретиться в воскресенье для переговоров о коалиции",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2771,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-      "title_ru": "Во Франции проходят общенациональные протесты против насилия в отношении женщин",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-28 14:03:16"
-    },
-    {
-      "id": 2770,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
-      "title_ru": "Горячая линия США для сообщения о деятельности картелей была осуждена Мексикой как иностранное вмешательство",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2769,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state",
-      "title_ru": "Австралийские консерваторы надеются на победу в штате, задающем тенденции",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2768,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 28 ноября 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2767,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
-      "title_ru": "Военные США отрицают наличие каких-либо проблем с вычислительной платформой после сообщения о взломе",
-      "status": "published",
-      "published_to_telegram_at": "2026-11-28 14:03:17"
     }
   ]
 }
