@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-06T12:33:34.129073+00:00",
+  "updated_at": "2026-12-06T20:53:17.230194+00:00",
   "posts": [
+    {
+      "id": 2868,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+      "title_ru": "Действующий президент Гамбии Барроу обеспечивает себе третий срок после подсчета шариков",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2867,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+      "title_ru": "Израильские военные убили главу военного крыла ХАМАС в результате удара по Газе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2866,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+      "title_ru": "Марин Ле Пен и Джорджа Мелони: кому выгодно их воссоединение?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-06 20:53:16"
+    },
+    {
+      "id": 2865,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+      "title_ru": "Тысячи людей вышли на улицы Мексики, чтобы выразить протест против избирательных правил",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-06 20:53:16"
+    },
+    {
+      "id": 2864,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 6 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2863,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+      "title_ru": "Гади Айзенкот из Израиля заявляет, что сформировал правительство, поскольку стремится сменить Нетаньяху на посту премьер-министра",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-06 20:53:17"
+    },
     {
       "id": 2862,
       "source": "France 24",
@@ -430,54 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/01/video-shows-kim-jong-uns-armoured-train-arriving-in-beijing-ahead-of-xi-talks",
       "title_ru": "На видео показано прибытие бронированного поезда Ким Чен Ына в Пекин перед переговорами с Си Цзиньпином",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2808,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
-      "title_ru": "Израильские поселенцы подожгли церкви и автомобиль священника на оккупированном Западном берегу",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2807,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/01/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-",
-      "title_ru": "Карни раскритиковал «постыдное» решение Всемирной ассоциации водных видов спорта лишить Канаду права на проведение соревнований из-за запрета на участие российских спортсменов",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-01 12:19:11"
-    },
-    {
-      "id": 2806,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
-      "title_ru": "ООН обвиняет Израиль в вероятных «преступлениях против человечности» в Ливане",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-01 12:19:10"
-    },
-    {
-      "id": 2805,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/01/seven-european-countries-seek-to-evacuate-hundreds-of-children-from-gaza-for-treatment",
-      "title_ru": "Семь европейских стран стремятся эвакуировать сотни детей из Газы для лечения",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-01 12:19:10"
-    },
-    {
-      "id": 2804,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-midday",
-      "title_ru": "Последний выпуск новостей | 1 декабря 2026 г. – полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-01 12:19:09"
-    },
-    {
-      "id": 2803,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
-      "title_ru": "Представители Совета мира проинформировали Трампа о том, что Израиль одобрил размещение иностранных миротворцев в Газе",
       "status": "expired",
       "published_to_telegram_at": null
     }
