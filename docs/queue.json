@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-06T20:53:17.230194+00:00",
+  "updated_at": "2026-12-07T02:25:45.147515+00:00",
   "posts": [
+    {
+      "id": 2872,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "США заявляют, что американский самолет по ошибке атаковал сбитый F-16 недалеко от Ирана",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-07 02:25:45"
+    },
+    {
+      "id": 2871,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Военные США убили 2 человек при ударе по лодке в Карибском бассейне",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-07 02:25:44"
+    },
+    {
+      "id": 2870,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
+      "title_ru": "ЕС видит «новую эру» в отношениях между Европой и странами Персидского залива, а Турция призывает к самодостаточности в вопросах региональной безопасности",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2869,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
+      "title_ru": "Нидерланды: сотни людей вышли на марш в Гааге в поддержку МУС",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 2868,
       "source": "France 24",
@@ -446,38 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
       "title_ru": "Последний выпуск новостей | 2 декабря 2026 г. – Утро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2812,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing",
-      "title_ru": "Си Цзиньпин расстилает красную ковровую дорожку для Ким Чен Ына в Пекине",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2811,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
-      "title_ru": "«Можете по нему ходить?»: Президент Азербайджана Алиев подарил Трампу ковер с изображением его лица",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2810,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
-      "title_ru": "По данным расследования, проведенного армией, иранский беспилотник, убивший шестерых солдат в Кувейте, прошел незамеченным через систему противовоздушной обороны США",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-02 10:59:51"
-    },
-    {
-      "id": 2809,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/01/video-shows-kim-jong-uns-armoured-train-arriving-in-beijing-ahead-of-xi-talks",
-      "title_ru": "На видео показано прибытие бронированного поезда Ким Чен Ына в Пекин перед переговорами с Си Цзиньпином",
       "status": "expired",
       "published_to_telegram_at": null
     }
