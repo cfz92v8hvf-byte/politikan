@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-08T12:25:22.339136+00:00",
+  "updated_at": "2026-12-08T23:44:12.727760+00:00",
   "posts": [
+    {
+      "id": 2890,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+      "title_ru": "Спутниковые снимки демонстрируют наращивание российской военной инфраструктуры на границе с Финляндией",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2889,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
+      "title_ru": "Похоже, Трамп забыл, что промежуточные выборы уже состоялись",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2888,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+      "title_ru": "Зеленский призывает США оказать давление на Россию, а Трамп угрожает дальнейшим сокращением финансирования",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2887,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
+      "title_ru": "АдГ ностальгирует по «старым добрым временам» ГДР: «Довольно иронично», что крайне правые стремятся «захватить» советскую ностальгию",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-08 23:44:12"
+    },
+    {
+      "id": 2886,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
+      "title_ru": "Иран нанес удар по катарскому танкеру, в то время как страны Персидского залива формируют новую реальность в области региональной безопасности",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2885,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+      "title_ru": "Праздники и неопределенность: Сирия спустя два года после падения Асада",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-08 23:44:12"
+    },
     {
       "id": 2884,
       "source": "Euronews",
@@ -432,54 +480,6 @@
       "title_ru": "На фотографии видно оборудование Starlink в рядах Корпуса стражей Исламской революции Ирана",
       "status": "published",
       "published_to_telegram_at": "2026-12-04 17:09:37"
-    },
-    {
-      "id": 2830,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-      "title_ru": "На Дохинском форуме 2026 года будут обсуждаться мировые кризисы в условиях, когда война в Иране меняет ситуацию в Персидском заливе и на Ближнем Востоке",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2829,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
-      "title_ru": "Трамп говорит, что не хочет «потерять» генерального директора Nvidia Дженсена Хуанга",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2828,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-      "title_ru": "Айзенкот обещает, что на следующей неделе в Израиле будет сформировано новое правительство без Нетаньяху",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 17:09:25"
-    },
-    {
-      "id": 2827,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 4 декабря 2026 г. – вечер",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 17:09:25"
-    },
-    {
-      "id": 2826,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Новости Индии: Моди назвал введение квот для женщин «важной вехой»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 08:19:02"
-    },
-    {
-      "id": 2825,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Станет ли дипломат из ОАЭ, обвиняемый в отрицании военных преступлений, следующим руководителем ООН?",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 08:18:59"
     }
   ]
 }
