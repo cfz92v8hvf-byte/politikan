@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-08T01:49:11.903596+00:00",
+  "updated_at": "2026-12-08T12:25:22.339136+00:00",
   "posts": [
+    {
+      "id": 2884,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
+      "title_ru": "Из-за сбежавшего тигра T37 в Южной Индии закрыты школы и введены предписания оставаться дома",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2883,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit",
+      "title_ru": "Тюркские государства запускают торговую платформу и расширяют инвестиционные связи на саммите в Баку",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2882,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
+      "title_ru": "Германия: сотни людей вышли на митинг против перспективы формирования первого правительства земли под руководством АдГ",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2881,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
+      "title_ru": "Скрытое и смертоносное препятствие на пути к восстановлению Сирии",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2880,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 8 декабря 2026 г. – Полдень",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-08 12:25:22"
+    },
+    {
+      "id": 2879,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut",
+      "title_ru": "Сторонники «Хезболлы» бросают фейерверки в полицейских во время демонстраций в Бейруте",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-08 12:25:21"
+    },
     {
       "id": 2878,
       "source": "Euronews",
@@ -432,54 +480,6 @@
       "title_ru": "Станет ли дипломат из ОАЭ, обвиняемый в отрицании военных преступлений, следующим руководителем ООН?",
       "status": "published",
       "published_to_telegram_at": "2026-12-04 08:18:59"
-    },
-    {
-      "id": 2824,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-      "title_ru": "Лидер венесуэльской оппозиции Гонсалес Уррутия возвращается домой из изгнания",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2823,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-      "title_ru": "Онлайн-трансляция: Франция вызвала российского посла в связи с «поддельной» стенограммой телефонного разговора Макрона и Бернхема",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 08:19:02"
-    },
-    {
-      "id": 2822,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 4 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 08:19:02"
-    },
-    {
-      "id": 2821,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry",
-      "title_ru": "Главный юрист Nvidia противоречит показаниям Хуана в ходе расширяющегося расследования",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-03 13:15:29"
-    },
-    {
-      "id": 2820,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
-      "title_ru": "FRANCE 24 исполняется 20 лет: InfoMigrants — новости о миграции для борьбы с дезинформацией",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-03 13:15:28"
-    },
-    {
-      "id": 2819,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
-      "title_ru": "Министр внутренних дел Венесууэлы говорит: «Пусть приезжает», — в то время как лидер оппозиции Гонсалес готовится вернуться из изгнания",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
