@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-09T07:59:45.918374+00:00",
+  "updated_at": "2026-12-09T23:20:19.854509+00:00",
   "posts": [
+    {
+      "id": 2897,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Лидер азербайджанской оппозиции Керимли приговорен к 17 годам тюрьмы",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2896,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Бывший судья МУС Пиллэй получит Нобелевскую премию мира в Осло",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2895,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Израиль: Эйзенкот заключил сделку с ультраортодоксальной партией",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2894,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
+      "title_ru": "Китай «серьезно обеспокоен» сообщением о том, что ЦРУ делится разведывательными данными об ИИ с американскими компаниями",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 2893,
       "source": "France 24",
@@ -446,38 +478,6 @@
       "source": "DW",
       "source_url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-rdf",
       "title_ru": "Крит: протесты в связи с прибытием все большего числа беженцев из Ливии",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2837,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Кристин Лагард избрана главой ВЭФ в Давосе по завершении срока полномочий в ЕЦБ",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2836,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
-      "title_ru": "Бывший советник Трампа Джон Болтон приговорен к шести месяцам тюрьмы за секретные дневники",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2835,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
-      "title_ru": "Над Гаваной разбросали картофельное пюре и листовки с призывом к «независимости»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 23:57:27"
-    },
-    {
-      "id": 2834,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
-      "title_ru": "Президент Бразилии предупреждает союзников по МЕРКОСУР о независимых торговых соглашениях",
       "status": "expired",
       "published_to_telegram_at": null
     }
