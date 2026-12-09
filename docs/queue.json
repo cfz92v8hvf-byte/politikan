@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-08T23:44:12.727760+00:00",
+  "updated_at": "2026-12-09T07:59:45.918374+00:00",
   "posts": [
+    {
+      "id": 2893,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261209-pelosi-ends-nearly-40-year-career-with-farewell-address-to-us-congress",
+      "title_ru": "Пелоси завершает почти 40-летнюю карьеру прощальным обращением к Конгрессу США",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-09 07:59:45"
+    },
+    {
+      "id": 2892,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/09/latest-news-bulletin-december-9th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 9 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-09 07:59:45"
+    },
+    {
+      "id": 2891,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government",
+      "title_ru": "Парламент Израиля соберется в четверг, чтобы проголосовать за правительство Эйзенкота",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-09 07:59:44"
+    },
     {
       "id": 2890,
       "source": "France 24",
@@ -456,30 +480,6 @@
       "title_ru": "Президент Бразилии предупреждает союзников по МЕРКОСУР о независимых торговых соглашениях",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2833,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
-      "title_ru": "Верховный суд США отказался приостановить казнь стрелка с военной базы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 23:57:27"
-    },
-    {
-      "id": 2832,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
-      "title_ru": "20 лет Румынии в ЕС: незавершенный европейский путь (часть 1)",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 17:09:37"
-    },
-    {
-      "id": 2831,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
-      "title_ru": "На фотографии видно оборудование Starlink в рядах Корпуса стражей Исламской революции Ирана",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-04 17:09:37"
     }
   ]
 }
