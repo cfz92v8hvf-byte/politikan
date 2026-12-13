@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-13T03:12:48.724043+00:00",
+  "updated_at": "2026-12-13T17:58:28.308826+00:00",
   "posts": [
+    {
+      "id": 2921,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+      "title_ru": "Израиль расследует провалы 7 октября",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2920,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign",
+      "title_ru": "Французский мэр-правый Лиснар начинает президентскую кампанию",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-13 17:58:28"
+    },
+    {
+      "id": 2919,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
+      "title_ru": "Азербайджан заявляет об «изменении» характера экономического сотрудничества с США в связи с подписанием соглашений в преддверии саммита «Группы двадцати»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2918,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
+      "title_ru": "Премьер-министр Израиля Эйзенкот намерен создать государственную комиссию по расследованию нападений 7 октября",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2917,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
+      "title_ru": "США готовятся принять саммит лидеров G20 в Майами на фоне обострения глобальных конфликтов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2916,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 13 декабря 2026 г. – Вечер",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-13 17:58:27"
+    },
     {
       "id": 2915,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Ле Пен из Франции встречается с Мелони с прицелом на новые европейские альянсы",
       "status": "published",
       "published_to_telegram_at": "2026-12-06 12:33:34"
-    },
-    {
-      "id": 2861,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
-      "title_ru": "Годовщина нападения на пляже Бонди — «очень тяжелое» событие для евреев Австралии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 12:33:33"
-    },
-    {
-      "id": 2860,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
-      "title_ru": "По словам официальных лиц, Франция вдвое сократит количество туристических виз для россиян",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 12:33:33"
-    },
-    {
-      "id": 2859,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-      "title_ru": "Военные США казнили стрелка из Форт-Худа расстрельной командой",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2858,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-      "title_ru": "Израиль заявляет, что его силы убили главу военного крыла ХАМАС в Газе",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2857,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 6 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 12:33:32"
-    },
-    {
-      "id": 2856,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Иран заявляет, что 5 танкеров «пострадали от взрывов» в Ормузском проливе",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-05 22:47:30"
     }
   ]
 }
