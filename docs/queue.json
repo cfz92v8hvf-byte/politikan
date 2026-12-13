@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:26:05.018159+00:00",
+  "updated_at": "2026-12-13T03:12:48.724043+00:00",
   "posts": [
     {
       "id": 2915,
@@ -38,7 +38,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
       "title_ru": "Пучдемон возвращается в Барселону свободным человеком, поскольку каталонское движение за независимость теряет импульс",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
