@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-13T17:58:28.308826+00:00",
+  "updated_at": "2026-12-14T07:40:27.511125+00:00",
   "posts": [
+    {
+      "id": 2927,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+      "title_ru": "Онлайн-трансляция: По словам Корпуса стражей Исламской революции, Иран нанес удар по центру управления беспилотниками США в Кувейте",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-14 07:40:27"
+    },
+    {
+      "id": 2926,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
+      "title_ru": "Новый премьер-министр Израиля Эйзенкот объявляет о расследовании провалов в сфере безопасности, предшествовавших нападениям 7 октября",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-14 07:40:26"
+    },
+    {
+      "id": 2925,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+      "title_ru": "Власти Кувейта сообщили о перехвате беспилотников рано утром в понедельник на фоне подозрений в возобновлении иранских атак.",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2924,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+      "title_ru": "По данным гражданской обороны, в результате израильских нападений в секторе Газа погибли по меньшей мере семь палестинцев, в том числе один ребенок.",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2923,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 14 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-14 07:40:27"
+    },
+    {
+      "id": 2922,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+      "title_ru": "По словам Ли, Трамп и Ким «ощущают необходимость» снова встретиться",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-14 07:40:26"
+    },
     {
       "id": 2921,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Действующий президент Гамбии Барроу обеспечивает себе третий срок после подсчета шариков",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2867,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-      "title_ru": "Израильские военные убили главу военного крыла ХАМАС в результате удара по Газе",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2866,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
-      "title_ru": "Марин Ле Пен и Джорджа Мелони: кому выгодно их воссоединение?",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 20:53:16"
-    },
-    {
-      "id": 2865,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-      "title_ru": "Тысячи людей вышли на улицы Мексики, чтобы выразить протест против избирательных правил",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 20:53:16"
-    },
-    {
-      "id": 2864,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 6 декабря 2026 г. – Вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2863,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-      "title_ru": "Гади Айзенкот из Израиля заявляет, что сформировал правительство, поскольку стремится сменить Нетаньяху на посту премьер-министра",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 20:53:17"
-    },
-    {
-      "id": 2862,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-      "title_ru": "Ле Пен из Франции встречается с Мелони с прицелом на новые европейские альянсы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-06 12:33:34"
     }
   ]
 }
