@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:40:27.511125+00:00",
+  "updated_at": "2026-12-15T04:05:42.254837+00:00",
   "posts": [
     {
       "id": 2927,
@@ -22,7 +22,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
       "title_ru": "Власти Кувейта сообщили о перехвате беспилотников рано утром в понедельник на фоне подозрений в возобновлении иранских атак.",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -30,7 +30,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
       "title_ru": "По данным гражданской обороны, в результате израильских нападений в секторе Газа погибли по меньшей мере семь палестинцев, в том числе один ребенок.",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
