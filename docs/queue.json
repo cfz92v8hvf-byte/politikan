@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-16T11:54:33.543532+00:00",
+  "updated_at": "2026-12-16T20:58:59.664822+00:00",
   "posts": [
+    {
+      "id": 2945,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+      "title_ru": "Действительно ли Трамп сказал, что «не испытывает уважения» к Эммануэлю Макрону на саммите G20?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 20:58:59"
+    },
+    {
+      "id": 2944,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+      "title_ru": "🔴Французский суд готовится вынести решение по апелляции Ле Пен по делу о растрате перед президентскими выборами",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 20:58:58"
+    },
+    {
+      "id": 2943,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+      "title_ru": "Гибридная война: «Необходимо, чтобы Россия почувствовала последствия», — говорит бывший сотрудник ЦРУ",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 20:58:57"
+    },
+    {
+      "id": 2942,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/16/at-least-341-journalists-behind-bars-worldwide-half-facing-state-security-charges-press-ri",
+      "title_ru": "По данным правозащитной организации, по всему миру за решеткой находятся не менее 341 журналиста, причем половина из них обвиняется в преступлениях против государственной безопасности.",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2941,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 16 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2940,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+      "title_ru": "В результате израильского удара по объекту ООН в Сирии погибли два непальских миротворца и получили ранения еще около десяти человек",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 20:58:59"
+    },
     {
       "id": 2939,
       "source": "Euronews",
@@ -432,54 +480,6 @@
       "title_ru": "Иран нанес удар по катарскому танкеру, в то время как страны Персидского залива формируют новую реальность в области региональной безопасности",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2885,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
-      "title_ru": "Праздники и неопределенность: Сирия спустя два года после падения Асада",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-08 23:44:12"
-    },
-    {
-      "id": 2884,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
-      "title_ru": "Из-за сбежавшего тигра T37 в Южной Индии закрыты школы и введены предписания оставаться дома",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2883,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit",
-      "title_ru": "Тюркские государства запускают торговую платформу и расширяют инвестиционные связи на саммите в Баку",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2882,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
-      "title_ru": "Германия: сотни людей вышли на митинг против перспективы формирования первого правительства земли под руководством АдГ",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2881,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
-      "title_ru": "Скрытое и смертоносное препятствие на пути к восстановлению Сирии",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2880,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 8 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-08 12:25:22"
     }
   ]
 }
