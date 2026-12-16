@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-15T04:05:42.254837+00:00",
+  "updated_at": "2026-12-16T00:29:45.810070+00:00",
   "posts": [
+    {
+      "id": 2933,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+      "title_ru": "В прямом эфире: В результате российского ракетного удара в Украине погибли 7 человек, а Трамп призвал Зеленского уйти в отставку",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 00:29:45"
+    },
+    {
+      "id": 2932,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+      "title_ru": "Трамп говорит, что Зеленский и Путин должны встретиться для переговоров о прекращении войны в Украине",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2931,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts",
+      "title_ru": "Указ Путина побуждает государство изымать средства с банковских счетов умерших россиян",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2930,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+      "title_ru": "Украина: трогательные сцены возвращения 500 военнослужащих из российского плена",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2929,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+      "title_ru": "Сотруднику иммиграционной службы США предъявлено обвинение в связи со смертельным ранением медсестры Алекс Претти",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2928,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
+      "title_ru": "Гражданин США приговорен к 7,5 годам тюрьмы в России по делу о контрабанде наркотиков",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-16 00:29:45"
+    },
     {
       "id": 2927,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Украина: лицевые протезы помогают военным и гражданским лицам вернуться к нормальной жизни",
       "status": "published",
       "published_to_telegram_at": "2026-12-07 11:59:40"
-    },
-    {
-      "id": 2873,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work",
-      "title_ru": "На саммите по технологическим инновациям в Баку обсуждаются ИИ, энергетика и будущее сферы труда",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-07 11:59:39"
-    },
-    {
-      "id": 2872,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "США заявляют, что американский самолет по ошибке атаковал сбитый F-16 недалеко от Ирана",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-07 02:25:45"
-    },
-    {
-      "id": 2871,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Военные США убили 2 человек при ударе по лодке в Карибском бассейне",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-07 02:25:44"
-    },
-    {
-      "id": 2870,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
-      "title_ru": "ЕС видит «новую эру» в отношениях между Европой и странами Персидского залива, а Турция призывает к самодостаточности в вопросах региональной безопасности",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2869,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
-      "title_ru": "Нидерланды: сотни людей вышли на марш в Гааге в поддержку МУС",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2868,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
-      "title_ru": "Действующий президент Гамбии Барроу обеспечивает себе третий срок после подсчета шариков",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
