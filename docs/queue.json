@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T19:24:22.559976+00:00",
+  "updated_at": "2026-12-17T23:00:11.230229+00:00",
   "posts": [
+    {
+      "id": 2969,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+      "title_ru": "Британский политик Бернэм хочет упразднить Палату лордов, которой 700 лет. Вот что это значит",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2968,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+      "title_ru": "Конгресс США преодолел вето на законопроект Эпштейна",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2967,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+      "title_ru": "Лутник подвергся жесткому допросу в Сенате США в связи со скандалом вокруг Nvidia",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 23:00:11"
+    },
+    {
+      "id": 2966,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+      "title_ru": "Испанская полиция провела обыск в штаб-квартире партии «Вокс» в рамках расследования дела о мошенничестве в ЕС",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 23:00:10"
+    },
+    {
+      "id": 2965,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+      "title_ru": "Трамп поддерживает гипотетический совместный список Вэнса и Рубио на президентских выборах 2028 года",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 23:00:10"
+    },
+    {
+      "id": 2964,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+      "title_ru": "По словам официального лица, члены правительства Кубы обращаются за помощью к США, чтобы покинуть страну",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 23:00:08"
+    },
     {
       "id": 2963,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Последний выпуск новостей | 12 декабря 2026 г. – Полдень",
       "status": "published",
       "published_to_telegram_at": "2026-12-12 11:26:03"
-    },
-    {
-      "id": 2909,
-      "source": "Council of the EU",
-      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-      "title_ru": "Европейские бизнес-кошельки: Совет и Парламент заключили соглашение о цифровых инструментах для упрощения взаимодействия с государственными органами",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-11 04:40:32"
-    },
-    {
-      "id": 2908,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Гади Айзенкот становится новым премьер-министром Израиля, сместив Нетаньяху",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2907,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Урсула фон дер Ляйен исключает третий срок на посту главы ЕС",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-11 04:40:31"
-    },
-    {
-      "id": 2906,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race",
-      "title_ru": "Лиснар позиционирует себя как «противоядие от крайностей» в президентской гонке во Франции",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2905,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
-      "title_ru": "Хуан из Nvidia обещает новые меры безопасности для предотвращения контрабанды чипов в Китай",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2904,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
-      "title_ru": "Прямой эфир: Министр иностранных дел Франции призывает Китай помочь избежать эскалации войны в Украине",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-11 04:40:31"
     }
   ]
 }
