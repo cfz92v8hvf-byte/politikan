@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T14:40:11.455732+00:00",
+  "updated_at": "2026-12-17T19:24:22.559976+00:00",
   "posts": [
+    {
+      "id": 2963,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+      "title_ru": "Трамп заявляет, что будет накладывать вето на законопроект Эпштейна «снова и снова»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2962,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns",
+      "title_ru": "Рори Стюарт предупреждает: Европа должна перестать полагаться на США и Китай",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2961,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
+      "title_ru": "Специальный представитель ЕС по отношениям со странами Персидского залива предвидит «новую эру» стратегического альянса между ЕС и странами Персидского залива",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2960,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
+      "title_ru": "Глава Министерства торговли США Лутник заявил, что Элис Хуанг будет предъявлено обвинение «очень скоро»",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 19:24:22"
+    },
+    {
+      "id": 2959,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 17 декабря 2026 г. – Вечер",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 19:24:22"
+    },
+    {
+      "id": 2958,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+      "title_ru": "МУС обнародовал ордера на арест венесуэльских чиновников в связи с предполагаемыми преступлениями против человечности",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 19:24:21"
+    },
     {
       "id": 2957,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Прямой эфир: Министр иностранных дел Франции призывает Китай помочь избежать эскалации войны в Украине",
       "status": "published",
       "published_to_telegram_at": "2026-12-11 04:40:31"
-    },
-    {
-      "id": 2903,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
-      "title_ru": "Украина: под завалами торгового центра в Чернигове найдена погибшая женщина",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2902,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane",
-      "title_ru": "Трамп чествует израильского пассажира, который помог предотвратить нападение на кабину пилотов самолета авиакомпании Flydubai",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2901,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/10/qatar-and-the-netherlands-sign-defence-mediation-and-food-security-agreements-during-royal",
-      "title_ru": "Катар и Нидерланды подписали соглашения в области обороны, посредничества и продовольственной безопасности во время королевского государственного визита",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-10 11:30:31"
-    },
-    {
-      "id": 2900,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york",
-      "title_ru": "В Нью-Йорке представлен гигантский снежный шар, высмеивающий связи Трампа и Эпштейна",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-10 11:30:31"
-    },
-    {
-      "id": 2899,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 10 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-10 11:30:30"
-    },
-    {
-      "id": 2898,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
-      "title_ru": "По словам представителя ООН, война России в Украине может снова перекинуться на Ливию, — сообщает Euronews",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-10 11:30:30"
     }
   ]
 }
