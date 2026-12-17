@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-16T20:58:59.664822+00:00",
+  "updated_at": "2026-12-17T01:45:14.186297+00:00",
   "posts": [
+    {
+      "id": 2951,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Высший суд Франции отклонил апелляцию Марин Ле Пен по делу о растрате",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2950,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "ЕС назначил де Коса новым главой Европейского центрального банка",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 01:45:13"
+    },
+    {
+      "id": 2949,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+      "title_ru": "🔴 Израильские военные «непреднамеренно» нанесли удар по посту ООН в Сирии, убив четырех миротворцев",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2948,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+      "title_ru": "Google соглашается выплатить 1 миллиард долларов в рамках урегулирования спора о конфиденциальности данных детей в связи с поиском на основе ИИ",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2947,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+      "title_ru": "Вождь бразильских коренных народов Раони похоронен в тропических лесах Амазонии",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 01:45:14"
+    },
+    {
+      "id": 2946,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+      "title_ru": "Канада обвиняет Иран в причастности к нападениям на консульство США и еврейские объекты",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-17 01:45:13"
+    },
     {
       "id": 2945,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Последний выпуск новостей | 9 декабря 2026 г. – Утро",
       "status": "published",
       "published_to_telegram_at": "2026-12-09 07:59:45"
-    },
-    {
-      "id": 2891,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government",
-      "title_ru": "Парламент Израиля соберется в четверг, чтобы проголосовать за правительство Эйзенкота",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-09 07:59:44"
-    },
-    {
-      "id": 2890,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-      "title_ru": "Спутниковые снимки демонстрируют наращивание российской военной инфраструктуры на границе с Финляндией",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2889,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
-      "title_ru": "Похоже, Трамп забыл, что промежуточные выборы уже состоялись",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2888,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
-      "title_ru": "Зеленский призывает США оказать давление на Россию, а Трамп угрожает дальнейшим сокращением финансирования",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2887,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
-      "title_ru": "АдГ ностальгирует по «старым добрым временам» ГДР: «Довольно иронично», что крайне правые стремятся «захватить» советскую ностальгию",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-08 23:44:12"
-    },
-    {
-      "id": 2886,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
-      "title_ru": "Иран нанес удар по катарскому танкеру, в то время как страны Персидского залива формируют новую реальность в области региональной безопасности",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
