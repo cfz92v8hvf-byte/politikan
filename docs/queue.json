@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:48:48.304849+00:00",
+  "updated_at": "2026-12-17T14:40:11.455732+00:00",
   "posts": [
     {
       "id": 2957,
@@ -30,7 +30,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
       "title_ru": "Совет Безопасности ООН не смог договориться о преемнике Антониу Гутерриша после 11-го предварительного голосования",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
