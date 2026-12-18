@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-18T19:39:31.845305+00:00",
+  "updated_at": "2026-12-18T23:08:50.731247+00:00",
   "posts": [
+    {
+      "id": 2992,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Германия призывает к обеспечению «безопасных морских путей» в условиях войн в Украине и Иране",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2991,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Что произойдет с материалами по делу Эпштейна после того, как Конгресс преодолеет вето Трампа?",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2990,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+      "title_ru": "Правительство Франции приняло бюджет на 2027 год, выдержав все вотумы недоверия",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-18 23:08:50"
+    },
     {
       "id": 2989,
       "source": "France 24",
@@ -456,30 +480,6 @@
       "title_ru": "В прямом эфире: В результате российского ракетного удара в Украине погибли 7 человек, а Трамп призвал Зеленского уйти в отставку",
       "status": "published",
       "published_to_telegram_at": "2026-12-16 00:29:45"
-    },
-    {
-      "id": 2932,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-      "title_ru": "Трамп говорит, что Зеленский и Путин должны встретиться для переговоров о прекращении войны в Украине",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2931,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts",
-      "title_ru": "Указ Путина побуждает государство изымать средства с банковских счетов умерших россиян",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2930,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
-      "title_ru": "Украина: трогательные сцены возвращения 500 военнослужащих из российского плена",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
