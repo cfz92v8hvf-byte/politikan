@@ -1,12 +1,28 @@
 {
-  "updated_at": "2026-12-17T23:00:11.230229+00:00",
+  "updated_at": "2026-12-18T02:04:38.995467+00:00",
   "posts": [
+    {
+      "id": 2971,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "В условиях ужесточения иммиграционной политики из США выезжает больше людей, чем въезжает",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 2970,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+      "title_ru": "Зеленский обвиняет Трампа в том, что тот «встал на сторону России» после встречи с лидерами ЕС",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-18 02:04:38"
+    },
     {
       "id": 2969,
       "source": "France 24",
       "source_url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
       "title_ru": "Британский политик Бернэм хочет упразднить Палату лордов, которой 700 лет. Вот что это значит",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -14,7 +30,7 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
       "title_ru": "Конгресс США преодолел вето на законопроект Эпштейна",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -464,22 +480,6 @@
       "title_ru": "Марокканское, тунисское и ливийское еврейское наследие в новом правительстве Израиля",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2911,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
-      "title_ru": "Пучдемон возвращается в Барселону свободным человеком, поскольку каталонское движение за независимость теряет импульс",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2910,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 12 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-12 11:26:03"
     }
   ]
 }
