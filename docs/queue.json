@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T02:17:58.482326+00:00",
+  "updated_at": "2026-12-19T08:07:30.573310+00:00",
   "posts": [
+    {
+      "id": 2999,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Администрация Трампа собирается депортировать 4400 сомалийских беженцев",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 08:07:29"
+    },
+    {
+      "id": 2998,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Виктор Орбан сплел репрессивную сеть государственной слежки в Венгрии",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 08:07:29"
+    },
+    {
+      "id": 2997,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+      "title_ru": "Несколько человек погибли и многие пропали без вести после наводнений в Эквадоре",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 08:07:30"
+    },
+    {
+      "id": 2996,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 08:07:30"
+    },
     {
       "id": 2995,
       "source": "DW",
@@ -448,38 +480,6 @@
       "title_ru": "В результате израильского удара по объекту ООН в Сирии погибли два непальских миротворца и получили ранения еще около десяти человек",
       "status": "published",
       "published_to_telegram_at": "2026-12-16 20:58:59"
-    },
-    {
-      "id": 2939,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
-      "title_ru": "Премьер-министр Израиля Гади Айзенкот обещает принять жесткие меры в отношении «расистского» насилия над гражданами арабского происхождения",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2938,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
-      "title_ru": "По словам Сеула, Северная Корея выпустила в море несколько ракет, включая баллистические",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2937,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar",
-      "title_ru": "Иранские аналитики говорят о возможности новых протестов в связи с ростом стоимости жизни",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-16 11:54:33"
-    },
-    {
-      "id": 2936,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 16 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-16 11:54:32"
     }
   ]
 }
