@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-19T18:36:02.352632+00:00",
+  "updated_at": "2026-12-19T21:44:54.350970+00:00",
   "posts": [
+    {
+      "id": 3017,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Румыния заявляет, что Россия наносит удары беспилотниками по судам в Черном море",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3016,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Бангладеш: 6 человек погибли в столкновениях со сторонниками свергнутой премьер-министриши Хасины",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3015,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Рождество в Украине: под российскими бомбардировками и в надежде на чудо",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 21:44:53"
+    },
+    {
+      "id": 3014,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+      "title_ru": "Непал и Сирия требуют независимого расследования ООН удара Израиля, в результате которого погибли четыре миротворца",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 21:44:54"
+    },
+    {
+      "id": 3013,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+      "title_ru": "Нетаньяху призывает демонстрантов в Тель-Авиве бороться с новым правительством Израиля «везде»",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 21:44:53"
+    },
+    {
+      "id": 3012,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+      "title_ru": "Нигерия столкнулась с масштабным отключением электроэнергии",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 21:44:52"
+    },
     {
       "id": 3011,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "МУС обнародовал ордера на арест венесуэльских чиновников в связи с предполагаемыми преступлениями против человечности",
       "status": "published",
       "published_to_telegram_at": "2026-12-17 19:24:21"
-    },
-    {
-      "id": 2957,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
-      "title_ru": "Мадуро и его жена добиваются снятия обвинений США на основании иммунитета",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 07:48:48"
-    },
-    {
-      "id": 2956,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine",
-      "title_ru": "Онлайн-трансляция: российские войска наносят удары по Запорожью, целью являются юго-восточные регионы Украины",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 07:48:47"
-    },
-    {
-      "id": 2955,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
-      "title_ru": "По данным ООН, число погибших в результате «случайного удара» Израиля по опорному пункту ООН в Сирии возросло до четырех",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2954,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
-      "title_ru": "Совет Безопасности ООН не смог договориться о преемнике Антониу Гутерриша после 11-го предварительного голосования",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2953,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 17 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 07:48:47"
-    },
-    {
-      "id": 2952,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
-      "title_ru": "Трамп наложил вето на законопроект, требующий обнародования дополнительных документов по делу Эпштейна",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 07:48:47"
     }
   ]
 }
