@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-19T14:18:11.682398+00:00",
+  "updated_at": "2026-12-19T18:36:02.352632+00:00",
   "posts": [
+    {
+      "id": 3011,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Война в Судане по-прежнему является крупнейшим гуманитарным кризисом в мире",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 18:36:01"
+    },
+    {
+      "id": 3010,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+      "title_ru": "ХАМАС обвиняет Эйзенкота из Израиля в «вопиющем пренебрежении» режимом прекращения огня в Газе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3009,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+      "title_ru": "Эйзенкот заявил, что Израиль не покинет Газу в «обозримом будущем»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3008,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+      "title_ru": "США заявляют, что сомалийские беженцы без постоянного вида на жительство могут быть депортированы",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 18:36:02"
+    },
+    {
+      "id": 3007,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+      "title_ru": "Украинские журналисты рискуют быть призванными на военную службу по мере нарастания напряженности в отношениях с правительством",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 18:36:01"
+    },
+    {
+      "id": 3006,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – вечер",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-19 18:36:01"
+    },
     {
       "id": 3005,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Трамп наложил вето на законопроект, требующий обнародования дополнительных документов по делу Эпштейна",
       "status": "published",
       "published_to_telegram_at": "2026-12-17 07:48:47"
-    },
-    {
-      "id": 2951,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Высший суд Франции отклонил апелляцию Марин Ле Пен по делу о растрате",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2950,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "ЕС назначил де Коса новым главой Европейского центрального банка",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 01:45:13"
-    },
-    {
-      "id": 2949,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-      "title_ru": "🔴 Израильские военные «непреднамеренно» нанесли удар по посту ООН в Сирии, убив четырех миротворцев",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2948,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-      "title_ru": "Google соглашается выплатить 1 миллиард долларов в рамках урегулирования спора о конфиденциальности данных детей в связи с поиском на основе ИИ",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2947,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
-      "title_ru": "Вождь бразильских коренных народов Раони похоронен в тропических лесах Амазонии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 01:45:14"
-    },
-    {
-      "id": 2946,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
-      "title_ru": "Канада обвиняет Иран в причастности к нападениям на консульство США и еврейские объекты",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 01:45:13"
     }
   ]
 }
