@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-20T19:57:39.485846+00:00",
+  "updated_at": "2026-12-20T23:21:33.721082+00:00",
   "posts": [
+    {
+      "id": 3040,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Сербия обратится за международной помощью в связи со взрывом на оружейном заводе",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 23:21:33"
+    },
+    {
+      "id": 3039,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "title_ru": "Ожидается, что в понедельник Макрон посетит французских миротворцев ООН в Ливане",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3038,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+      "title_ru": "Сенат США принял законопроекты об ужесточении экспорта чипов после скандала с Nvidia",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 23:21:33"
+    },
     {
       "id": 3037,
       "source": "DW",
@@ -22,7 +46,7 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
       "title_ru": "По данным ООН, в результате ударов беспилотников в лагере для перемещенных лиц в Судане погибли десятки людей",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -30,7 +54,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
       "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – вечер",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -456,30 +480,6 @@
       "title_ru": "Австралийское расследование антисемитизма не выявило просчетов разведки перед стрельбой в синагоге Бонди-Джанкшен в Хануку",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2980,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/18/russia-plans-limit-on-foreign-mobile-traffic-as-vpn-curbs-tighten",
-      "title_ru": "Россия планирует ограничить иностранный мобильный трафик на фоне ужесточения мер в отношении VPN-сервисов",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2979,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 18 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2978,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-      "title_ru": "Землетрясение магнитудой 7,2 произошло на севере Японии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 14:56:49"
     }
   ]
 }
