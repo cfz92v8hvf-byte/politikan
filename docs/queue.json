@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-20T10:55:12.703543+00:00",
+  "updated_at": "2026-12-20T16:03:01.258404+00:00",
   "posts": [
+    {
+      "id": 3031,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+      "title_ru": "🔴 По словам министра внутренних дел, французские власти предотвратили нападение на политических деятелей и средства массовой информации",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 16:03:01"
+    },
+    {
+      "id": 3030,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+      "title_ru": "Сенат США утвердил более 100 кандидатов Трампа до того, как Республиканская партия потеряла большинство",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 16:03:00"
+    },
+    {
+      "id": 3029,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+      "title_ru": "Министерство внутренних дел Австралии подверглось кибератаке",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3028,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3027,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
+      "title_ru": "Иордания казнила девять человек, осужденных за террористические преступления",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3026,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
+      "title_ru": "Реформа системы обороны Японии стоимостью 410 млрд долларов США получила поддержку США и Европы, несмотря на возражения Китая и России",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 16:03:00"
+    },
     {
       "id": 3025,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Драка в парламенте Косово вызвала протесты в столице",
       "status": "published",
       "published_to_telegram_at": "2026-12-18 08:04:54"
-    },
-    {
-      "id": 2971,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "В условиях ужесточения иммиграционной политики из США выезжает больше людей, чем въезжает",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2970,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-      "title_ru": "Зеленский обвиняет Трампа в том, что тот «встал на сторону России» после встречи с лидерами ЕС",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 02:04:38"
-    },
-    {
-      "id": 2969,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
-      "title_ru": "Британский политик Бернэм хочет упразднить Палату лордов, которой 700 лет. Вот что это значит",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2968,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
-      "title_ru": "Конгресс США преодолел вето на законопроект Эпштейна",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2967,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
-      "title_ru": "Лутник подвергся жесткому допросу в Сенате США в связи со скандалом вокруг Nvidia",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 23:00:11"
-    },
-    {
-      "id": 2966,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
-      "title_ru": "Испанская полиция провела обыск в штаб-квартире партии «Вокс» в рамках расследования дела о мошенничестве в ЕС",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 23:00:10"
     }
   ]
 }
