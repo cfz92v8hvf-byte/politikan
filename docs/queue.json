@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T00:08:03.255303+00:00",
+  "updated_at": "2026-12-20T05:15:34.041156+00:00",
   "posts": [
+    {
+      "id": 3019,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Мелания Трамп обвиняет законодателя во «лжи» о материалах по делу Эпштейна",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3018,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Протесты в Израиле перерастают в беспорядки, поскольку Нетаньяху стремится отстранить Эйзенкота от должности",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 05:15:33"
+    },
     {
       "id": 3017,
       "source": "DW",
@@ -464,22 +480,6 @@
       "title_ru": "Глава Министерства торговли США Лутник заявил, что Элис Хуанг будет предъявлено обвинение «очень скоро»",
       "status": "published",
       "published_to_telegram_at": "2026-12-17 19:24:22"
-    },
-    {
-      "id": 2959,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 17 декабря 2026 г. – Вечер",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 19:24:22"
-    },
-    {
-      "id": 2958,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-      "title_ru": "МУС обнародовал ордера на арест венесуэльских чиновников в связи с предполагаемыми преступлениями против человечности",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 19:24:21"
     }
   ]
 }
