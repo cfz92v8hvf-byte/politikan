@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-20T05:15:34.041156+00:00",
+  "updated_at": "2026-12-20T10:55:12.703543+00:00",
   "posts": [
+    {
+      "id": 3025,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+      "title_ru": "Война в Украине: российские беспилотники превратили Краматорск в зону поражения",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 10:55:12"
+    },
+    {
+      "id": 3024,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+      "title_ru": "«Хезболла» провела масштабный митинг в Бейруте на фоне напряженности в отношениях с ливанским правительством",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 10:55:12"
+    },
+    {
+      "id": 3023,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+      "title_ru": "Бангладеш развернул тысячи сотрудников служб безопасности после гибели демонстрантов",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 10:55:11"
+    },
+    {
+      "id": 3022,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
+      "title_ru": "Неделя в фотографиях: золотой идол Трампа, освобождение украинских военнопленных, Рождество в Лахоре",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-20 10:55:11"
+    },
+    {
+      "id": 3021,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – Утро",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3020,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+      "title_ru": "По меньшей мере 29 полицейских получили ранения в результате вспышки насилия во время антиправительственных протестов в Израиле",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3019,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Испанская полиция провела обыск в штаб-квартире партии «Вокс» в рамках расследования дела о мошенничестве в ЕС",
       "status": "published",
       "published_to_telegram_at": "2026-12-17 23:00:10"
-    },
-    {
-      "id": 2965,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
-      "title_ru": "Трамп поддерживает гипотетический совместный список Вэнса и Рубио на президентских выборах 2028 года",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 23:00:10"
-    },
-    {
-      "id": 2964,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
-      "title_ru": "По словам официального лица, члены правительства Кубы обращаются за помощью к США, чтобы покинуть страну",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 23:00:08"
-    },
-    {
-      "id": 2963,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
-      "title_ru": "Трамп заявляет, что будет накладывать вето на законопроект Эпштейна «снова и снова»",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2962,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns",
-      "title_ru": "Рори Стюарт предупреждает: Европа должна перестать полагаться на США и Китай",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2961,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
-      "title_ru": "Специальный представитель ЕС по отношениям со странами Персидского залива предвидит «новую эру» стратегического альянса между ЕС и странами Персидского залива",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2960,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
-      "title_ru": "Глава Министерства торговли США Лутник заявил, что Элис Хуанг будет предъявлено обвинение «очень скоро»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-17 19:24:22"
     }
   ]
 }
