@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-21T02:33:19.606838+00:00",
+  "updated_at": "2026-12-21T09:35:39.718458+00:00",
   "posts": [
+    {
+      "id": 3048,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Новости Индии: оппозиция требует обсудить SIR в парламенте",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-21 09:35:39"
+    },
+    {
+      "id": 3047,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+      "title_ru": "«Здесь ты живешь настоящим»: Олег, раненый солдат, о вечеринках в Киеве",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3046,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "title_ru": "🔴 Прямой эфир: Барро из Франции ненадолго въехал в Газу — впервые для министра иностранных дел с начала войны",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-21 09:35:39"
+    },
+    {
+      "id": 3045,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+      "title_ru": "Недавно назначенный премьер-министр Израиля Эйзенкот осудил антиправительственные демонстрации, переросшие в беспорядки",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3044,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+      "title_ru": "Число погибших в прибрежном городе на западе Эквадора, пострадавшем от Эль-Ниньо, возросло до 19 после обнаружения новых жертв.",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3043,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-morning",
+      "title_ru": "Последний выпуск новостей | 21 декабря 2026 г. – Утро",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3042,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Гаити: банды под давлением, жители по-прежнему во власти преступников",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 2988,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-      "title_ru": "Жителей Юго-Восточной Азии «обманом» заставили воевать за Россию в Украине",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2987,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-      "title_ru": "Возле штаб-квартиры правительства Ливана вспыхнул пожар во время протестов сторонников «Хезболлы» в Бейруте",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2986,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
-      "title_ru": "Российский удар разрушил историческую казачью церковь в украинском Запорожье",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2985,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 18 декабря 2026 г. – Вечер",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 19:39:31"
-    },
-    {
-      "id": 2984,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry",
-      "title_ru": "Министерство по делам иммиграции сообщает, что Дания ведет переговоры с Афганистаном о принудительном возвращении мигрантов",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 19:39:31"
-    },
-    {
-      "id": 2983,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
-      "title_ru": "«Нам нужен щит для нашей деятельности в ЕС»: судья Международного уголовного суда Гийу",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 14:56:49"
     }
   ]
 }
