@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-21T19:30:52.429002+00:00",
+  "updated_at": "2026-12-22T01:48:14.289990+00:00",
   "posts": [
+    {
+      "id": 3054,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+      "title_ru": "🔴 Совет Безопасности выбирает представительницу Гайаны Кэтрин Поллард в качестве временного Генерального секретаря ООН",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3053,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+      "title_ru": "Планы по обустройству границы ЮАР принимают форму",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3052,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+      "title_ru": "Французские крайне левые и крайне правые протестуют против того, что их держат в неведении относительно предполагаемого террористического заговора",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3051,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+      "title_ru": "Законодатели США приняли законопроект об ужесточении экспорта чипов для ИИ в Китай",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-22 01:48:14"
+    },
+    {
+      "id": 3050,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+      "title_ru": "Макрон призывает к «новой многонациональной миссии» на юге Ливана во время визита к французским войскам",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3049,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+      "title_ru": "Совет Безопасности рекомендует высокопоставленную чиновницу Кэтрин Поллард на должность исполняющей обязанности Генерального секретаря ООН",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3048,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Трамп назвал чипы тайваньского производства «сделанными в Китае»",
       "status": "published",
       "published_to_telegram_at": "2026-12-19 02:17:58"
-    },
-    {
-      "id": 2994,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Американский солдат осужден за мошенничество, связанное со ставками на Polymarket на задержание Мадуро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 02:17:58"
-    },
-    {
-      "id": 2993,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-      "title_ru": "Премьер-министр Великобритании хочет заменить неизбираемую палату избранным сенатом",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2992,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Германия призывает к обеспечению «безопасных морских путей» в условиях войн в Украине и Иране",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2991,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Что произойдет с материалами по делу Эпштейна после того, как Конгресс преодолеет вето Трампа?",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2990,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-      "title_ru": "Правительство Франции приняло бюджет на 2027 год, выдержав все вотумы недоверия",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-18 23:08:50"
-    },
-    {
-      "id": 2989,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-      "title_ru": "Гаити: банды под давлением, жители по-прежнему во власти преступников",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
