@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:46:56.990493+00:00",
+  "updated_at": "2026-12-22T21:05:20.906790+00:00",
   "posts": [
     {
       "id": 3066,
@@ -46,7 +46,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
       "title_ru": "В результате удара беспилотника в Ираке погибли по меньшей мере четыре человека, а Иран нанес удар по базе в Кувейте",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
