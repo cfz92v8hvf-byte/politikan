@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T01:48:14.289990+00:00",
+  "updated_at": "2026-12-22T08:02:02.558390+00:00",
   "posts": [
+    {
+      "id": 3060,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
+      "title_ru": "Прямой эфир: Макрон встретится с президентом Ливана в Бейруте",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3059,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
+      "title_ru": "«Мы шутим о том, что умрем во время танцев»: как киевская техно-сцена помогает Дарине жить во время войны",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-22 08:02:02"
+    },
+    {
+      "id": 3058,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning",
+      "title_ru": "Последний выпуск новостей | 22 декабря 2026 г. – Утро",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3057,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+      "title_ru": "Трамп и Эйзенкот обсудят Иран, Газу и Сирию на первых личных переговорах",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-22 08:02:02"
+    },
+    {
+      "id": 3056,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/22/footballers-hit-the-ground-as-bees-invade-pitch-in-benin",
+      "title_ru": "Футболисты упали на землю, когда на поле в Бенине налетели пчелы",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-22 08:02:01"
+    },
+    {
+      "id": 3055,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/residents-of-ecuador-town-buried-by-mudslide-after-el-nino-rains-say-aid-is-insufficient",
+      "title_ru": "Жители эквадорского города, погребенного под селевым потоком после дождей, вызванных Эль-Ниньо, говорят, что помощи недостаточно",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-22 08:02:01"
+    },
     {
       "id": 3054,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – Полдень",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3000,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-      "title_ru": "Трамп угрожает вывести войска США из Южной Кореи из-за торговых споров и расходов на оборону",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 2999,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Администрация Трампа собирается депортировать 4400 сомалийских беженцев",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 08:07:29"
-    },
-    {
-      "id": 2998,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Виктор Орбан сплел репрессивную сеть государственной слежки в Венгрии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 08:07:29"
-    },
-    {
-      "id": 2997,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-      "title_ru": "Несколько человек погибли и многие пропали без вести после наводнений в Эквадоре",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 08:07:30"
-    },
-    {
-      "id": 2996,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 08:07:30"
-    },
-    {
-      "id": 2995,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Трамп назвал чипы тайваньского производства «сделанными в Китае»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 02:17:58"
     }
   ]
 }
