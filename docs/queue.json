@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T08:02:02.558390+00:00",
+  "updated_at": "2026-12-22T15:46:56.990493+00:00",
   "posts": [
+    {
+      "id": 3066,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
+      "title_ru": "Самая странная гонка в мире: бегите, пока не останется только один",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3065,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
+      "title_ru": "Великобритания и Азербайджан подписали «крупнейший» план сотрудничества в области обороны до 2027 года",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3064,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+      "title_ru": "Министр экономики Германии заявил, что страна «немного вышла из формы», но реструктуризация ей не требуется",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3063,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
+      "title_ru": "По словам исследователя, сайты, связанные с Кремлем, распространяют через чат-ботов ложные истории",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3062,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
+      "title_ru": "Последний выпуск новостей | 22 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3061,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+      "title_ru": "В результате удара беспилотника в Ираке погибли по меньшей мере четыре человека, а Иран нанес удар по базе в Кувейте",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3060,
       "source": "France 24",
@@ -22,7 +70,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning",
       "title_ru": "Последний выпуск новостей | 22 декабря 2026 г. – Утро",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -432,54 +480,6 @@
       "title_ru": "Украинские журналисты рискуют быть призванными на военную службу по мере нарастания напряженности в отношениях с правительством",
       "status": "published",
       "published_to_telegram_at": "2026-12-19 18:36:01"
-    },
-    {
-      "id": 3006,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – вечер",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 18:36:01"
-    },
-    {
-      "id": 3005,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261219-the-beloved-intermarch%C3%A9-christmas-advert-featuring-the-vegetarian-wolf-is-back",
-      "title_ru": "Вернулась всеми любимая рождественская реклама Intermarché с вегетарианским волком",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 14:18:11"
-    },
-    {
-      "id": 3004,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-      "title_ru": "Глава ЕС осудил «атаки российских беспилотников» на торговые суда в румынских водах",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 14:18:11"
-    },
-    {
-      "id": 3003,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-      "title_ru": "Франция развертывает полицейские силы и вводит ограничения в преддверии протестов против роста стоимости жизни",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 14:18:10"
-    },
-    {
-      "id": 3002,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-      "title_ru": "Администрация Трампа продвигает продажу оружия Израилю почти на 7 миллиардов долларов",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3001,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 19 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
