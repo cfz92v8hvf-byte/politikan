@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T21:05:20.906790+00:00",
+  "updated_at": "2026-12-23T01:17:08.436196+00:00",
   "posts": [
+    {
+      "id": 3072,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Россия нанесла удар по Киеву накануне рождественского перемирия — мэр",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3071,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+      "title_ru": "Как скандал с Nvidia потряс США в гонке ИИ с Китаем",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3070,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+      "title_ru": "Франция сталкивается с «наркокризисом» на фоне рекордных изъятий кокаина",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3069,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+      "title_ru": "Нигерия частично закрывает границу с Нигером из-за наплыва беженцев",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3068,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "title_ru": "Трамп заявил об отсутствии «непосредственных планов» по нанесению новых ударов по Ирану после встречи с Эйзенкотом",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 01:17:08"
+    },
+    {
+      "id": 3067,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+      "title_ru": "США предупреждают, что военные действия с Ираном могут «быстро обостриться» по мере усиления иранских атак и столкновений в Ормузском проливе",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 01:17:08"
+    },
     {
       "id": 3066,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Нетаньяху призывает демонстрантов в Тель-Авиве бороться с новым правительством Израиля «везде»",
       "status": "published",
       "published_to_telegram_at": "2026-12-19 21:44:53"
-    },
-    {
-      "id": 3012,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-      "title_ru": "Нигерия столкнулась с масштабным отключением электроэнергии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 21:44:52"
-    },
-    {
-      "id": 3011,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Война в Судане по-прежнему является крупнейшим гуманитарным кризисом в мире",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 18:36:01"
-    },
-    {
-      "id": 3010,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-      "title_ru": "ХАМАС обвиняет Эйзенкота из Израиля в «вопиющем пренебрежении» режимом прекращения огня в Газе",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3009,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-      "title_ru": "Эйзенкот заявил, что Израиль не покинет Газу в «обозримом будущем»",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3008,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-      "title_ru": "США заявляют, что сомалийские беженцы без постоянного вида на жительство могут быть депортированы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 18:36:02"
-    },
-    {
-      "id": 3007,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
-      "title_ru": "Украинские журналисты рискуют быть призванными на военную службу по мере нарастания напряженности в отношениях с правительством",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 18:36:01"
     }
   ]
 }
