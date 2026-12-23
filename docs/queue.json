@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23T01:17:08.436196+00:00",
+  "updated_at": "2026-12-23T07:22:52.934774+00:00",
   "posts": [
+    {
+      "id": 3078,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Украина: Россия наносит удары по Киеву накануне рождественского прекращения огня",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 07:22:51"
+    },
+    {
+      "id": 3077,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "title_ru": "Вооруженные силы США проводят военные учения вблизи Кубы на фоне усиления давления на Гавану",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3076,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+      "title_ru": "Клинт Иствуд, сострадательный консерватор, который отказался от Трампа",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3075,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "title_ru": "«Музыка исцеляет, взрывы убивают»: украинский солдат меняет передовую на работу барменом на рейвах в Киеве",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 07:22:51"
+    },
+    {
+      "id": 3074,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+      "title_ru": "Трамп исключает немедленное совместное наступление на Иран после встречи с премьер-министром Израиля Эйзенкотом",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 07:22:52"
+    },
+    {
+      "id": 3073,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning",
+      "title_ru": "Последний выпуск новостей | 23 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-23 07:22:52"
+    },
     {
       "id": 3072,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Мелания Трамп обвиняет законодателя во «лжи» о материалах по делу Эпштейна",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3018,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Протесты в Израиле перерастают в беспорядки, поскольку Нетаньяху стремится отстранить Эйзенкота от должности",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 05:15:33"
-    },
-    {
-      "id": 3017,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Румыния заявляет, что Россия наносит удары беспилотниками по судам в Черном море",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3016,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Бангладеш: 6 человек погибли в столкновениях со сторонниками свергнутой премьер-министриши Хасины",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3015,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Рождество в Украине: под российскими бомбардировками и в надежде на чудо",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 21:44:53"
-    },
-    {
-      "id": 3014,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-      "title_ru": "Непал и Сирия требуют независимого расследования ООН удара Израиля, в результате которого погибли четыре миротворца",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 21:44:54"
-    },
-    {
-      "id": 3013,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-      "title_ru": "Нетаньяху призывает демонстрантов в Тель-Авиве бороться с новым правительством Израиля «везде»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-19 21:44:53"
     }
   ]
 }
