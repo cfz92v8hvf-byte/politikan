@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23T07:22:52.934774+00:00",
+  "updated_at": "2026-12-23T15:07:36.816548+00:00",
   "posts": [
+    {
+      "id": 3084,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
+      "title_ru": "Министр иностранных дел заявил, что некоторые тайцы присоединились к российской армии «добровольно», а других обманули",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3083,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
+      "title_ru": "Бывший американский дипломат заявил Euronews, что Иран будет пытаться удерживать Ормузский пролив «в течение очень долгого времени»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3082,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028",
+      "title_ru": "Трамп заявил, что Израилю больше не понадобится военная помощь США после 2028 года",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3081,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+      "title_ru": "Премьер-министр Ливана критикует сторонников «Хезболлы» за блокирование дорог в Бейруте на фоне усиления протестов против разоружения",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3080,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
+      "title_ru": "США одобрили сделку по продаже Саудовской Аравии системы предупреждения о ракетном нападении стоимостью 12 миллиардов долларов на фоне возобновления атак хуситов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3079,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday",
+      "title_ru": "Последний выпуск новостей | 23 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3078,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Война в Украине: российские беспилотники превратили Краматорск в зону поражения",
       "status": "published",
       "published_to_telegram_at": "2026-12-20 10:55:12"
-    },
-    {
-      "id": 3024,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-      "title_ru": "«Хезболла» провела масштабный митинг в Бейруте на фоне напряженности в отношениях с ливанским правительством",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 10:55:12"
-    },
-    {
-      "id": 3023,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-      "title_ru": "Бангладеш развернул тысячи сотрудников служб безопасности после гибели демонстрантов",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 10:55:11"
-    },
-    {
-      "id": 3022,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
-      "title_ru": "Неделя в фотографиях: золотой идол Трампа, освобождение украинских военнопленных, Рождество в Лахоре",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 10:55:11"
-    },
-    {
-      "id": 3021,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – Утро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3020,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-      "title_ru": "По меньшей мере 29 полицейских получили ранения в результате вспышки насилия во время антиправительственных протестов в Израиле",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3019,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Мелания Трамп обвиняет законодателя во «лжи» о материалах по делу Эпштейна",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
