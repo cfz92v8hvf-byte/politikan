@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23T20:45:41.879877+00:00",
+  "updated_at": "2026-12-24T00:56:06.547089+00:00",
   "posts": [
+    {
+      "id": 3090,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Штайнмайер: Немецкая демократия «сильнее, чем некоторые думают»",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 00:56:06"
+    },
+    {
+      "id": 3089,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Кэтрин Поллард приведена к присяге в качестве первой женщины, временно исполняющей обязанности Генерального секретаря ООН",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 00:56:05"
+    },
+    {
+      "id": 3088,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "title_ru": "После смертоносных российских ударов на Украине началось хрупкое рождественское перемирие",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 00:56:05"
+    },
+    {
+      "id": 3087,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "title_ru": "США и Китай продлевают торговое перемирие на шесть месяцев, замораживая тарифы до июля",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 00:56:04"
+    },
+    {
+      "id": 3086,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "title_ru": "ООН назначает Кэтрин Поллард исполняющей обязанности Генерального секретаря",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3085,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+      "title_ru": "Украина: пожарные борются с огнем в офисах МККК в Киеве после российского нападения",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3084,
       "source": "Euronews",
@@ -432,54 +480,6 @@
       "title_ru": "🔴 По словам министра внутренних дел, французские власти предотвратили нападение на политических деятелей и средства массовой информации",
       "status": "published",
       "published_to_telegram_at": "2026-12-20 16:03:01"
-    },
-    {
-      "id": 3030,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
-      "title_ru": "Сенат США утвердил более 100 кандидатов Трампа до того, как Республиканская партия потеряла большинство",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 16:03:00"
-    },
-    {
-      "id": 3029,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-      "title_ru": "Министерство внутренних дел Австралии подверглось кибератаке",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3028,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3027,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-      "title_ru": "Иордания казнила девять человек, осужденных за террористические преступления",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3026,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
-      "title_ru": "Реформа системы обороны Японии стоимостью 410 млрд долларов США получила поддержку США и Европы, несмотря на возражения Китая и России",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 16:03:00"
-    },
-    {
-      "id": 3025,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
-      "title_ru": "Война в Украине: российские беспилотники превратили Краматорск в зону поражения",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 10:55:12"
     }
   ]
 }
