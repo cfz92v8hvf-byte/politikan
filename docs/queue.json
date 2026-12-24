@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-24T00:56:06.547089+00:00",
+  "updated_at": "2026-12-24T07:17:54.695319+00:00",
   "posts": [
+    {
+      "id": 3093,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "США и Китай продлевают торговое перемирие на шесть месяцев на фоне напряженности, связанной с чипами для ИИ",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3092,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+      "title_ru": "Онлайн-трансляция: По сообщениям, в результате ударов украинских беспилотников за ночь погибли два человека, несмотря на рождественское перемирие",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 07:17:54"
+    },
+    {
+      "id": 3091,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 24 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 07:17:54"
+    },
     {
       "id": 3090,
       "source": "DW",
@@ -46,7 +70,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
       "title_ru": "Украина: пожарные борются с огнем в офисах МККК в Киеве после российского нападения",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -456,30 +480,6 @@
       "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – вечер",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3033,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-      "title_ru": "Беспилотник остановил перекачку нефти в Басре, а КСИР сообщает о взрывах танкеров в Ормузском проливе",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 19:57:39"
-    },
-    {
-      "id": 3032,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-      "title_ru": "Два человека погибли после того, как «Хезболла» провела масштабный митинг в Бейруте в связи с планами разоружения",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 19:57:38"
-    },
-    {
-      "id": 3031,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-      "title_ru": "🔴 По словам министра внутренних дел, французские власти предотвратили нападение на политических деятелей и средства массовой информации",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 16:03:01"
     }
   ]
 }
