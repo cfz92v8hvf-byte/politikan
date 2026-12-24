@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-24T14:56:05.533606+00:00",
+  "updated_at": "2026-12-24T20:33:30.590776+00:00",
   "posts": [
+    {
+      "id": 3099,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+      "title_ru": "Рождество: что думают украинцы и россияне о перемирии?",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3098,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+      "title_ru": "Франция получит ускоренный доступ к препарату Расонкве для лечения рака поджелудочной железы",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 20:33:30"
+    },
+    {
+      "id": 3097,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+      "title_ru": "Украина и Россия заявляют, что рождественское перемирие в целом соблюдается, несмотря на нарушения, о которых сообщают обе стороны",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-24 20:33:30"
+    },
+    {
+      "id": 3096,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+      "title_ru": "США и Китай продлевают торговое перемирие до июля 2027 года, несмотря на напряженность в связи с ограничениями на поставки чипов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3095,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+      "title_ru": "Сирийские христиане празднуют третье Рождество после падения режима Асада",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3094,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 24 декабря 2026 г. – вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3093,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Сербия обратится за международной помощью в связи со взрывом на оружейном заводе",
       "status": "published",
       "published_to_telegram_at": "2026-12-20 23:21:33"
-    },
-    {
-      "id": 3039,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-      "title_ru": "Ожидается, что в понедельник Макрон посетит французских миротворцев ООН в Ливане",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3038,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
-      "title_ru": "Сенат США принял законопроекты об ужесточении экспорта чипов после скандала с Nvidia",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 23:21:33"
-    },
-    {
-      "id": 3037,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Украина заявляет, что новые удары по Крымскому мосту полностью прекратили движение транспорта",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 19:57:38"
-    },
-    {
-      "id": 3036,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "102-летняя украинка, пережившая Голодомор, вспоминает, как потеряла семью из-за голода",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-20 19:57:38"
-    },
-    {
-      "id": 3035,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "title_ru": "По данным ООН, в результате ударов беспилотников в лагере для перемещенных лиц в Судане погибли десятки людей",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3034,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 20 декабря 2026 г. – вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
