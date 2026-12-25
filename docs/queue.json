@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-25T14:41:41.513115+00:00",
+  "updated_at": "2026-12-25T20:14:52.929022+00:00",
   "posts": [
+    {
+      "id": 3118,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
+      "title_ru": "Мьянма: напряженное Рождество в Каренской области",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3117,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+      "title_ru": "Экс-премьер-министр Хасина планирует вернуться в Бангладеш",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3116,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+      "title_ru": "Король Карл III в ежегодном рождественском обращении заявил, что технологии не должны «затмевать» человечность",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 20:14:52"
+    },
+    {
+      "id": 3115,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
+      "title_ru": "Президент Узбекистана отметил заслуги чемпиона мира по шахматам Синдарова и поставил цель по достижению ВВП в 430 млрд евро в своем ежегодном обращении",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3114,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+      "title_ru": "Япония утвердила рекордный оборонный бюджет в размере 77,3 миллиарда евро",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3113,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 25 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3112,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "«Мы шутим о том, что умрем во время танцев»: как киевская техно-сцена помогает Дарине жить во время войны",
       "status": "published",
       "published_to_telegram_at": "2026-12-22 08:02:02"
-    },
-    {
-      "id": 3058,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning",
-      "title_ru": "Последний выпуск новостей | 22 декабря 2026 г. – Утро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3057,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-      "title_ru": "Трамп и Эйзенкот обсудят Иран, Газу и Сирию на первых личных переговорах",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-22 08:02:02"
-    },
-    {
-      "id": 3056,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/22/footballers-hit-the-ground-as-bees-invade-pitch-in-benin",
-      "title_ru": "Футболисты упали на землю, когда на поле в Бенине налетели пчелы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-22 08:02:01"
-    },
-    {
-      "id": 3055,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/residents-of-ecuador-town-buried-by-mudslide-after-el-nino-rains-say-aid-is-insufficient",
-      "title_ru": "Жители эквадорского города, погребенного под селевым потоком после дождей, вызванных Эль-Ниньо, говорят, что помощи недостаточно",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-22 08:02:01"
-    },
-    {
-      "id": 3054,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-      "title_ru": "🔴 Совет Безопасности выбирает представительницу Гайаны Кэтрин Поллард в качестве временного Генерального секретаря ООН",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3053,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
-      "title_ru": "Планы по обустройству границы ЮАР принимают форму",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
