@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-25T07:04:16.412575+00:00",
+  "updated_at": "2026-12-25T14:41:41.513115+00:00",
   "posts": [
+    {
+      "id": 3112,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+      "title_ru": "Что нужно знать о том, как бывший премьер-министр Хасина игнорирует смертный приговор и планирует вернуться в Бангладеш",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3111,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+      "title_ru": "Киев и Москва обвиняют друг друга в нарушении режима прекращения огня",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3110,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+      "title_ru": "Санта посещает разрушенный войной город Гома в ДРК",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3109,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+      "title_ru": "Папа Римский стремится положить конец мраку, в котором пребывает человечество",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 14:41:41"
+    },
+    {
+      "id": 3108,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
+      "title_ru": "От МКС до парижских концертных залов: женщины, которые вошли в историю в 2026 году",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 14:41:41"
+    },
+    {
+      "id": 3107,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 25 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3106,
       "source": "DW",
@@ -430,54 +478,6 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
       "title_ru": "Планы по обустройству границы ЮАР принимают форму",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3052,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
-      "title_ru": "Французские крайне левые и крайне правые протестуют против того, что их держат в неведении относительно предполагаемого террористического заговора",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3051,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-      "title_ru": "Законодатели США приняли законопроект об ужесточении экспорта чипов для ИИ в Китай",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-22 01:48:14"
-    },
-    {
-      "id": 3050,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
-      "title_ru": "Макрон призывает к «новой многонациональной миссии» на юге Ливана во время визита к французским войскам",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3049,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-      "title_ru": "Совет Безопасности рекомендует высокопоставленную чиновницу Кэтрин Поллард на должность исполняющей обязанности Генерального секретаря ООН",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3048,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Новости Индии: оппозиция требует обсудить SIR в парламенте",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-21 09:35:39"
-    },
-    {
-      "id": 3047,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
-      "title_ru": "«Здесь ты живешь настоящим»: Олег, раненый солдат, о вечеринках в Киеве",
       "status": "expired",
       "published_to_telegram_at": null
     }
