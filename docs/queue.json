@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-25T00:39:39.311914+00:00",
+  "updated_at": "2026-12-25T07:04:16.412575+00:00",
   "posts": [
+    {
+      "id": 3106,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Трамп не исключает военные действия США против Кубы",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 07:04:16"
+    },
+    {
+      "id": 3105,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+      "title_ru": "Папа Римский Лев молится о мире, когда мир празднует Рождество",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3104,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+      "title_ru": "На фото: Санта-Клаус появляется в неожиданных местах по всему миру в это Рождество",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 07:04:16"
+    },
+    {
+      "id": 3103,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "title_ru": "Война в Украине: четыре человека получили ранения в результате российских ударов по Запорожью за 24 часа, несмотря на перемирие на время праздников",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 07:04:15"
+    },
+    {
+      "id": 3102,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 25 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-25 07:04:15"
+    },
     {
       "id": 3101,
       "source": "DW",
@@ -440,46 +480,6 @@
       "title_ru": "«Здесь ты живешь настоящим»: Олег, раненый солдат, о вечеринках в Киеве",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3046,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "title_ru": "🔴 Прямой эфир: Барро из Франции ненадолго въехал в Газу — впервые для министра иностранных дел с начала войны",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-21 09:35:39"
-    },
-    {
-      "id": 3045,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
-      "title_ru": "Недавно назначенный премьер-министр Израиля Эйзенкот осудил антиправительственные демонстрации, переросшие в беспорядки",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3044,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
-      "title_ru": "Число погибших в прибрежном городе на западе Эквадора, пострадавшем от Эль-Ниньо, возросло до 19 после обнаружения новых жертв.",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3043,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-morning",
-      "title_ru": "Последний выпуск новостей | 21 декабря 2026 г. – Утро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3042,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Вооруженные люди убили нескольких человек в ходе стрельбы на фоне всплеска насилия в Колумбии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-21 02:33:19"
     }
   ]
 }
