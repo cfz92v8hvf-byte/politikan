@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T00:11:51.327677+00:00",
+  "updated_at": "2026-12-26T06:09:50.564642+00:00",
   "posts": [
+    {
+      "id": 3122,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "title_ru": "Война в Украине: российские ракеты ударили по Киеву после окончания рождественского перемирия",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 06:09:50"
+    },
+    {
+      "id": 3121,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – Утро",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 06:09:50"
+    },
     {
       "id": 3120,
       "source": "DW",
@@ -462,22 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
       "title_ru": "По словам исследователя, сайты, связанные с Кремлем, распространяют через чат-ботов ложные истории",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3062,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
-      "title_ru": "Последний выпуск новостей | 22 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3061,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
-      "title_ru": "В результате удара беспилотника в Ираке погибли по меньшей мере четыре человека, а Иран нанес удар по базе в Кувейте",
       "status": "expired",
       "published_to_telegram_at": null
     }
