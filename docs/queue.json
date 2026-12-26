@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26T13:24:30.273485+00:00",
+  "updated_at": "2026-12-26T18:17:50.164834+00:00",
   "posts": [
+    {
+      "id": 3134,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Две женщины погибли в Эр-Рияде на фоне эскалации боевых действий в Йемене",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 18:17:48"
+    },
+    {
+      "id": 3133,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "title_ru": "Россия возобновляет удары по всей Украине",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3132,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+      "title_ru": "В результате нападений «Боко Харам» в Чаде погибли 56 человек",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 18:17:50"
+    },
+    {
+      "id": 3131,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "title_ru": "Украина: один человек погиб, 13 ранены в Киеве после окончания рождественского прекращения огня",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 18:17:49"
+    },
+    {
+      "id": 3130,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+      "title_ru": "В Сербии пройдут президентские выборы",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 18:17:49"
+    },
+    {
+      "id": 3129,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+      "title_ru": "Япония в принципе согласна увеличить выплаты за размещение американских войск на 57%",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3128,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "«Музыка исцеляет, взрывы убивают»: украинский солдат меняет передовую на работу барменом на рейвах в Киеве",
       "status": "published",
       "published_to_telegram_at": "2026-12-23 07:22:51"
-    },
-    {
-      "id": 3074,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-      "title_ru": "Трамп исключает немедленное совместное наступление на Иран после встречи с премьер-министром Израиля Эйзенкотом",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 07:22:52"
-    },
-    {
-      "id": 3073,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning",
-      "title_ru": "Последний выпуск новостей | 23 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 07:22:52"
-    },
-    {
-      "id": 3072,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Россия нанесла удар по Киеву накануне рождественского перемирия — мэр",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3071,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-      "title_ru": "Как скандал с Nvidia потряс США в гонке ИИ с Китаем",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3070,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-      "title_ru": "Франция сталкивается с «наркокризисом» на фоне рекордных изъятий кокаина",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3069,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-      "title_ru": "Нигерия частично закрывает границу с Нигером из-за наплыва беженцев",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
