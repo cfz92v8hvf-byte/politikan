@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-26T18:17:50.164834+00:00",
+  "updated_at": "2026-12-26T22:04:25.462818+00:00",
   "posts": [
+    {
+      "id": 3139,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Украина: Зеленский предупреждает о масштабных российских ударах перед Новым годом",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3138,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "title_ru": "В результате израильских ударов по Газе погибли по меньшей мере 11 человек, в том числе ребенок",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3137,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "title_ru": "Сторонники «Хезболлы» продолжают блокировать дороги к аэропорту Бейрута в ходе новых протестов",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 22:04:25"
+    },
+    {
+      "id": 3136,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3135,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+      "title_ru": "Французский кандидат Тедди Ринер проводит первый крупный митинг в Гваделупе на фоне трудностей с проведением опросов",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 22:04:24"
+    },
     {
       "id": 3134,
       "source": "DW",
@@ -440,46 +480,6 @@
       "title_ru": "США одобрили сделку по продаже Саудовской Аравии системы предупреждения о ракетном нападении стоимостью 12 миллиардов долларов на фоне возобновления атак хуситов",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3079,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday",
-      "title_ru": "Последний выпуск новостей | 23 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3078,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Украина: Россия наносит удары по Киеву накануне рождественского прекращения огня",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 07:22:51"
-    },
-    {
-      "id": 3077,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "title_ru": "Вооруженные силы США проводят военные учения вблизи Кубы на фоне усиления давления на Гавану",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3076,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-      "title_ru": "Клинт Иствуд, сострадательный консерватор, который отказался от Трампа",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3075,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-      "title_ru": "«Музыка исцеляет, взрывы убивают»: украинский солдат меняет передовую на работу барменом на рейвах в Киеве",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 07:22:51"
     }
   ]
 }
