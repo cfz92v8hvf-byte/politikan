@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26T06:09:50.564642+00:00",
+  "updated_at": "2026-12-26T13:24:30.273485+00:00",
   "posts": [
+    {
+      "id": 3128,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+      "title_ru": "СПП Вучича бойкотирует президентские выборы",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3127,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+      "title_ru": "Экс-премьер-министр Хасина вернется в Бангладеш в понедельник",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3126,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+      "title_ru": "По данным правительства, число погибших от лихорадки Эбола превысило 7000 человек, что является рекордным показателем для вспышки заболевания",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3125,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "title_ru": "Военный корабль США замечен у берегов Кубы на фоне растущей напряженности",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 13:24:29"
+    },
+    {
+      "id": 3124,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+      "title_ru": "Украина: сообщения о нескольких российских ударах после окончания рождественского перемирия",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 13:24:29"
+    },
+    {
+      "id": 3123,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – Полдень",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-26 13:24:30"
+    },
     {
       "id": 3122,
       "source": "France 24",
@@ -430,54 +478,6 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
       "title_ru": "Нигерия частично закрывает границу с Нигером из-за наплыва беженцев",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3068,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-      "title_ru": "Трамп заявил об отсутствии «непосредственных планов» по нанесению новых ударов по Ирану после встречи с Эйзенкотом",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 01:17:08"
-    },
-    {
-      "id": 3067,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
-      "title_ru": "США предупреждают, что военные действия с Ираном могут «быстро обостриться» по мере усиления иранских атак и столкновений в Ормузском проливе",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-23 01:17:08"
-    },
-    {
-      "id": 3066,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-      "title_ru": "Самая странная гонка в мире: бегите, пока не останется только один",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3065,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-      "title_ru": "Великобритания и Азербайджан подписали «крупнейший» план сотрудничества в области обороны до 2027 года",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3064,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-      "title_ru": "Министр экономики Германии заявил, что страна «немного вышла из формы», но реструктуризация ей не требуется",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3063,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-      "title_ru": "По словам исследователя, сайты, связанные с Кремлем, распространяют через чат-ботов ложные истории",
       "status": "expired",
       "published_to_telegram_at": null
     }
