@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T20:14:52.929022+00:00",
+  "updated_at": "2026-12-26T00:11:51.327677+00:00",
   "posts": [
+    {
+      "id": 3120,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Снижение рождаемости: спорная кампания России против абортов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3119,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+      "title_ru": "Французская суперзвезда Вембаньяма набрал 41 очко, что позволило «Сперс» обыграть «Никс» в матче-реванше финала НБА",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3118,
       "source": "France 24",
@@ -464,22 +480,6 @@
       "title_ru": "В результате удара беспилотника в Ираке погибли по меньшей мере четыре человека, а Иран нанес удар по базе в Кувейте",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3060,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
-      "title_ru": "Прямой эфир: Макрон встретится с президентом Ливана в Бейруте",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3059,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
-      "title_ru": "«Мы шутим о том, что умрем во время танцев»: как киевская техно-сцена помогает Дарине жить во время войны",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-22 08:02:02"
     }
   ]
 }
