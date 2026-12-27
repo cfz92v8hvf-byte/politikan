@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-27T14:50:47.811046+00:00",
+  "updated_at": "2026-12-27T19:36:40.362255+00:00",
   "posts": [
+    {
+      "id": 3156,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
+      "title_ru": "Дом де Голля во Франции признан историческим памятником",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3155,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+      "title_ru": "Хасине грозит арест со стороны правительства Бангладеш",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3154,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+      "title_ru": "Студенческое движение, меняющее Сербию изнутри",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-27 19:36:39"
+    },
+    {
+      "id": 3153,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+      "title_ru": "Диас-Канель заявил, что Куба не сдастся в случае возможной военной агрессии со стороны США",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3152,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 27 декабря 2026 г. – вечер",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-27 19:36:40"
+    },
+    {
+      "id": 3151,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+      "title_ru": "Эпидемия Эболы унесла более 7000 жизней из почти 14 000 случаев заболевания в ДР Конго",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-27 19:36:39"
+    },
     {
       "id": 3150,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Украина и Россия заявляют, что рождественское перемирие в целом соблюдается, несмотря на нарушения, о которых сообщают обе стороны",
       "status": "published",
       "published_to_telegram_at": "2026-12-24 20:33:30"
-    },
-    {
-      "id": 3096,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-      "title_ru": "США и Китай продлевают торговое перемирие до июля 2027 года, несмотря на напряженность в связи с ограничениями на поставки чипов",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3095,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-      "title_ru": "Сирийские христиане празднуют третье Рождество после падения режима Асада",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3094,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 24 декабря 2026 г. – вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3093,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "США и Китай продлевают торговое перемирие на шесть месяцев на фоне напряженности, связанной с чипами для ИИ",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3092,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-      "title_ru": "Онлайн-трансляция: По сообщениям, в результате ударов украинских беспилотников за ночь погибли два человека, несмотря на рождественское перемирие",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 07:17:54"
-    },
-    {
-      "id": 3091,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 24 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 07:17:54"
     }
   ]
 }
