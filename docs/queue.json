@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-27T07:42:51.255215+00:00",
+  "updated_at": "2026-12-27T14:50:47.811046+00:00",
   "posts": [
+    {
+      "id": 3150,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+      "title_ru": "Экс-премьер-министр Хасина возвращается в Бангладеш",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-27 14:50:47"
+    },
+    {
+      "id": 3149,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "title_ru": "Командир «Хезболлы» убит недалеко от Бейрута",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-27 14:50:47"
+    },
+    {
+      "id": 3148,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+      "title_ru": "По меньшей мере 31 полицейский получил ранения в ходе продолжающихся антиправительственных протестов в Израиле",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3147,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+      "title_ru": "ОБСЕ достигла соглашения о будущем председательстве после дипломатического тупика",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3146,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 27 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3145,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
+      "title_ru": "Белорусский Дед Мороз прокатился на танке в военно-историческом комплексе «Линия Сталина»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3144,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Последний выпуск новостей | 24 декабря 2026 г. – Утро",
       "status": "published",
       "published_to_telegram_at": "2026-12-24 07:17:54"
-    },
-    {
-      "id": 3090,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Штайнмайер: Немецкая демократия «сильнее, чем некоторые думают»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 00:56:06"
-    },
-    {
-      "id": 3089,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Кэтрин Поллард приведена к присяге в качестве первой женщины, временно исполняющей обязанности Генерального секретаря ООН",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 00:56:05"
-    },
-    {
-      "id": 3088,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-      "title_ru": "После смертоносных российских ударов на Украине началось хрупкое рождественское перемирие",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 00:56:05"
-    },
-    {
-      "id": 3087,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "title_ru": "США и Китай продлевают торговое перемирие на шесть месяцев, замораживая тарифы до июля",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-24 00:56:04"
-    },
-    {
-      "id": 3086,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-      "title_ru": "ООН назначает Кэтрин Поллард исполняющей обязанности Генерального секретаря",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3085,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
-      "title_ru": "Украина: пожарные борются с огнем в офисах МККК в Киеве после российского нападения",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
