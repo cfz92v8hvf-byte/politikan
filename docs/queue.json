@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T22:04:25.462818+00:00",
+  "updated_at": "2026-12-27T01:25:27.129693+00:00",
   "posts": [
+    {
+      "id": 3140,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "title_ru": "В результате российских ударов по Киеву погиб 1 человек и 13 получили ранения после окончания рождественского прекращения огня",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3139,
       "source": "DW",
@@ -470,14 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
       "title_ru": "Премьер-министр Ливана критикует сторонников «Хезболлы» за блокирование дорог в Бейруте на фоне усиления протестов против разоружения",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3080,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
-      "title_ru": "США одобрили сделку по продаже Саудовской Аравии системы предупреждения о ракетном нападении стоимостью 12 миллиардов долларов на фоне возобновления атак хуситов",
       "status": "expired",
       "published_to_telegram_at": null
     }
