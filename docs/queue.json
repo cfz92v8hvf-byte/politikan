@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-27T23:19:04.905502+00:00",
+  "updated_at": "2026-12-28T02:57:45.933850+00:00",
   "posts": [
+    {
+      "id": 3165,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Шейх Хасина направляется к границе с Бангладеш — сообщения СМИ",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 02:57:45"
+    },
+    {
+      "id": 3164,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "title_ru": "Свергнутая премьер-министр Бангладеш Шейх Хасина планирует вернуться из изгнания, несмотря на смертный приговор",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3163,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "title_ru": "Американские законодатели предостерегают от военных действий на Кубе на фоне растущих опасений нападения",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 02:57:45"
+    },
     {
       "id": 3162,
       "source": "DW",
@@ -38,7 +62,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
       "title_ru": "Судан объявил Эфиопию «государством-агрессором» в связи с предполагаемыми трансграничными нападениями",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -456,30 +480,6 @@
       "title_ru": "Трамп не исключает военные действия США против Кубы",
       "status": "published",
       "published_to_telegram_at": "2026-12-25 07:04:16"
-    },
-    {
-      "id": 3105,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-      "title_ru": "Папа Римский Лев молится о мире, когда мир празднует Рождество",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3104,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "title_ru": "На фото: Санта-Клаус появляется в неожиданных местах по всему миру в это Рождество",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 07:04:16"
-    },
-    {
-      "id": 3103,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "title_ru": "Война в Украине: четыре человека получили ранения в результате российских ударов по Запорожью за 24 часа, несмотря на перемирие на время праздников",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 07:04:15"
     }
   ]
 }
