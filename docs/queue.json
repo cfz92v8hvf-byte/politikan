@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-28T11:09:52.687362+00:00",
+  "updated_at": "2026-12-28T21:33:51.262487+00:00",
   "posts": [
+    {
+      "id": 3177,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
+      "title_ru": "ЕС призывает Трампа проявлять сдержанность после ударов США по Кубе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3176,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 28 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3175,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+      "title_ru": "Камерун: число погибших в давке перед концертом французской звезды рэпа возросло до 21 человека",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 21:33:51"
+    },
+    {
+      "id": 3174,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+      "title_ru": "В Риме и Берлине вспыхнули протесты против американских ударов по Кубе",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 21:33:50"
+    },
+    {
+      "id": 3173,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+      "title_ru": "11-этажное здание обрушилось на оживленную автомагистраль в Стамбуле",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 21:33:50"
+    },
+    {
+      "id": 3172,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel",
+      "title_ru": "Кашмир пострадал от самого сильного снегопада за последнее десятилетие, что привело к нарушению движения транспорта",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 21:33:50"
+    },
     {
       "id": 3171,
       "source": "France 24",
@@ -430,54 +478,6 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
       "title_ru": "Мьянма: напряженное Рождество в Каренской области",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3117,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "title_ru": "Экс-премьер-министр Хасина планирует вернуться в Бангладеш",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3116,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-      "title_ru": "Король Карл III в ежегодном рождественском обращении заявил, что технологии не должны «затмевать» человечность",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 20:14:52"
-    },
-    {
-      "id": 3115,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
-      "title_ru": "Президент Узбекистана отметил заслуги чемпиона мира по шахматам Синдарова и поставил цель по достижению ВВП в 430 млрд евро в своем ежегодном обращении",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3114,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-      "title_ru": "Япония утвердила рекордный оборонный бюджет в размере 77,3 миллиарда евро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3113,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 25 декабря 2026 г. – Вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3112,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-      "title_ru": "Что нужно знать о том, как бывший премьер-министр Хасина игнорирует смертный приговор и планирует вернуться в Бангладеш",
       "status": "expired",
       "published_to_telegram_at": null
     }
