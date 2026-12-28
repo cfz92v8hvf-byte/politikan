@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-28T02:57:45.933850+00:00",
+  "updated_at": "2026-12-28T11:09:52.687362+00:00",
   "posts": [
+    {
+      "id": 3171,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
+      "title_ru": "Забастовки в гаванском порту: Трамп говорит об «освобождении Кубы»",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 11:09:52"
+    },
+    {
+      "id": 3170,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
+      "title_ru": "Удары США по Кубе: ответит ли Гавана военным путем?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 11:09:52"
+    },
+    {
+      "id": 3169,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+      "title_ru": "Поддержанный студентами профессор Радомир Саичич побеждает на президентских выборах в Сербии",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 11:09:51"
+    },
+    {
+      "id": 3168,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+      "title_ru": "Бангладеш: кто такая Шейх Хасина, бывший премьер-министр, которой запретили вернуться в свою страну?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-28 11:09:50"
+    },
+    {
+      "id": 3167,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
+      "title_ru": "Последний выпуск новостей | 28 декабря 2026 г. – Утро",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3166,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+      "title_ru": "Трамп заявил, что США нанесли «точечный» удар по Кубе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3165,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Что нужно знать о том, как бывший премьер-министр Хасина игнорирует смертный приговор и планирует вернуться в Бангладеш",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3111,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-      "title_ru": "Киев и Москва обвиняют друг друга в нарушении режима прекращения огня",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3110,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-      "title_ru": "Санта посещает разрушенный войной город Гома в ДРК",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3109,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-      "title_ru": "Папа Римский стремится положить конец мраку, в котором пребывает человечество",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 14:41:41"
-    },
-    {
-      "id": 3108,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-      "title_ru": "От МКС до парижских концертных залов: женщины, которые вошли в историю в 2026 году",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 14:41:41"
-    },
-    {
-      "id": 3107,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 25 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3106,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Трамп не исключает военные действия США против Кубы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-25 07:04:16"
     }
   ]
 }
