@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-28T21:33:51.262487+00:00",
+  "updated_at": "2026-12-29T03:57:58.924160+00:00",
   "posts": [
+    {
+      "id": 3180,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+      "title_ru": "Судан вступил в конфликт с Эфиопией из-за трансграничных нападений СБП",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3179,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+      "title_ru": "Бразилия, Канада и Мексика призывают США прекратить дальнейшие удары по Кубе",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 03:57:58"
+    },
+    {
+      "id": 3178,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+      "title_ru": "Прямой эфир: Совет Безопасности ООН проведет экстренное заседание по вопросу об ударах США по Кубе",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 03:57:58"
+    },
     {
       "id": 3177,
       "source": "Euronews",
@@ -456,30 +480,6 @@
       "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – Утро",
       "status": "published",
       "published_to_telegram_at": "2026-12-26 06:09:50"
-    },
-    {
-      "id": 3120,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Снижение рождаемости: спорная кампания России против абортов",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3119,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
-      "title_ru": "Французская суперзвезда Вембаньяма набрал 41 очко, что позволило «Сперс» обыграть «Никс» в матче-реванше финала НБА",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3118,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-      "title_ru": "Мьянма: напряженное Рождество в Каренской области",
-      "status": "expired",
-      "published_to_telegram_at": null
     }
   ]
 }
