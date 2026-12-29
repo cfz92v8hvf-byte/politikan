@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-29T03:57:58.924160+00:00",
+  "updated_at": "2026-12-29T12:18:01.117327+00:00",
   "posts": [
+    {
+      "id": 3186,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
+      "title_ru": "Столица Греции сияет, когда тысячи людей запускают фонарики в небо",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3185,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+      "title_ru": "11-летний мальчик стал новым духовным лидером Монголии",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3184,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+      "title_ru": "Куба бросает вызов, поскольку Трамп угрожает «пойти до конца», нанося больше авиаударов США",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 12:18:01"
+    },
+    {
+      "id": 3183,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
+      "title_ru": "По словам аналитика, бомбардировка Гаваны США рассматривается как план «Анаконда», призванный вынудить Кубу пойти на сделку",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 12:18:00"
+    },
+    {
+      "id": 3182,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 29 декабря 2026 г. – Полдень",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 12:18:00"
+    },
+    {
+      "id": 3181,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
+      "title_ru": "Река Парагвай достигла рекордного уровня, что привело к эвакуации населения",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 12:17:59"
+    },
     {
       "id": 3180,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "Экс-премьер-министр Хасина вернется в Бангладеш в понедельник",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3126,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "title_ru": "По данным правительства, число погибших от лихорадки Эбола превысило 7000 человек, что является рекордным показателем для вспышки заболевания",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3125,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-      "title_ru": "Военный корабль США замечен у берегов Кубы на фоне растущей напряженности",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 13:24:29"
-    },
-    {
-      "id": 3124,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-      "title_ru": "Украина: сообщения о нескольких российских ударах после окончания рождественского перемирия",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 13:24:29"
-    },
-    {
-      "id": 3123,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – Полдень",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 13:24:30"
-    },
-    {
-      "id": 3122,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "title_ru": "Война в Украине: российские ракеты ударили по Киеву после окончания рождественского перемирия",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 06:09:50"
-    },
-    {
-      "id": 3121,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 06:09:50"
     }
   ]
 }
