@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-29T12:18:01.117327+00:00",
+  "updated_at": "2026-12-29T20:10:41.370979+00:00",
   "posts": [
+    {
+      "id": 3192,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+      "title_ru": "Газа: сохранение радости как акт неповиновения",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3191,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
+      "title_ru": "Удары США по Гаване: что послужило причиной атаки и почему именно сейчас?",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3190,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+      "title_ru": "Прямая угроза или предлог: обоснованны ли заявления США об арсенале кубинских беспилотников?",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 20:10:40"
+    },
+    {
+      "id": 3189,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+      "title_ru": "Зеленский предупреждает, что Россия планирует масштабное нападение до новогоднего перемирия",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3188,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 29 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3187,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+      "title_ru": "Путин выразил «твердую солидарность» с Кубой после ударов США по Гаване",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-29 20:10:41"
+    },
     {
       "id": 3186,
       "source": "Euronews",
@@ -14,7 +62,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
       "title_ru": "11-летний мальчик стал новым духовным лидером Монголии",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -430,54 +478,6 @@
       "source": "France 24",
       "source_url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
       "title_ru": "Россия возобновляет удары по всей Украине",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3132,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-      "title_ru": "В результате нападений «Боко Харам» в Чаде погибли 56 человек",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 18:17:50"
-    },
-    {
-      "id": 3131,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "title_ru": "Украина: один человек погиб, 13 ранены в Киеве после окончания рождественского прекращения огня",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 18:17:49"
-    },
-    {
-      "id": 3130,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-      "title_ru": "В Сербии пройдут президентские выборы",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 18:17:49"
-    },
-    {
-      "id": 3129,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
-      "title_ru": "Япония в принципе согласна увеличить выплаты за размещение американских войск на 57%",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3128,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-      "title_ru": "СПП Вучича бойкотирует президентские выборы",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3127,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "title_ru": "Экс-премьер-министр Хасина вернется в Бангладеш в понедельник",
       "status": "expired",
       "published_to_telegram_at": null
     }
