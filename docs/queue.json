@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-30T08:29:11.999828+00:00",
+  "updated_at": "2026-12-30T16:27:16.642003+00:00",
   "posts": [
+    {
+      "id": 3198,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+      "title_ru": "Россия и Украина обменялись 350 военнопленными с каждой стороны в преддверии краткосрочного прекращения огня на Новый год",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 16:27:16"
+    },
+    {
+      "id": 3197,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+      "title_ru": "Премьер-министр Франции Лекорню обвиняет ИИ в «волне» кибератак после взлома сайта парламента",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 16:27:15"
+    },
+    {
+      "id": 3196,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday",
+      "title_ru": "Последний выпуск новостей | 30 декабря 2026 г. – Полдень",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3195,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews",
+      "title_ru": "Аргументы США в пользу удара по Кубе напоминают доводы в пользу войны в Ираке, заявил посол Кубы в интервью Euronews",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3194,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+      "title_ru": "Китай и Северная Корея критикуют нападение США на Кубу, в то время как союзники США воздерживаются от осуждения",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3193,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/kazakhstan-in-2026-new-constitution-billions-in-investment-and-a-growing-economy",
+      "title_ru": "Казахстан в 2026 году: новая Конституция, миллиарды инвестиций и растущая экономика",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 16:27:16"
+    },
     {
       "id": 3192,
       "source": "France 24",
@@ -430,54 +478,6 @@
       "source": "DW",
       "source_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
       "title_ru": "Украина: Зеленский предупреждает о масштабных российских ударах перед Новым годом",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3138,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-      "title_ru": "В результате израильских ударов по Газе погибли по меньшей мере 11 человек, в том числе ребенок",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3137,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "title_ru": "Сторонники «Хезболлы» продолжают блокировать дороги к аэропорту Бейрута в ходе новых протестов",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 22:04:25"
-    },
-    {
-      "id": 3136,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 26 декабря 2026 г. – вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3135,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
-      "title_ru": "Французский кандидат Тедди Ринер проводит первый крупный митинг в Гваделупе на фоне трудностей с проведением опросов",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 22:04:24"
-    },
-    {
-      "id": 3134,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Две женщины погибли в Эр-Рияде на фоне эскалации боевых действий в Йемене",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-26 18:17:48"
-    },
-    {
-      "id": 3133,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-      "title_ru": "Россия возобновляет удары по всей Украине",
       "status": "expired",
       "published_to_telegram_at": null
     }
