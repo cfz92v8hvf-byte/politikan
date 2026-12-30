@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-30T16:27:16.642003+00:00",
+  "updated_at": "2026-12-30T22:23:57.741882+00:00",
   "posts": [
+    {
+      "id": 3204,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
+      "title_ru": "Вспомним тех, кого мы потеряли в 2026 году, от Долли Партон до Джесси Джексона и Клинта Иствуда",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 22:23:57"
+    },
+    {
+      "id": 3203,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-evening",
+      "title_ru": "Последний выпуск новостей | 30 декабря 2026 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3202,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/uzbekistan-opens-islamic-education-complex-in-afghanistan",
+      "title_ru": "Узбекистан открыл исламский образовательный комплекс в Афганистане",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3201,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year",
+      "title_ru": "Рио-де-Жанейро сталкивается с отключениями электроэнергии на фоне аномальной жары в преддверии Нового года",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3200,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
+      "title_ru": "Сомалийские пираты захватывают рыболовное судно на фоне возобновления пиратства у берегов Африканского Рога",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 22:23:57"
+    },
+    {
+      "id": 3199,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+      "title_ru": "Мощный зимний шторм вызвал наводнения на севере Калифорнии",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-30 22:23:56"
+    },
     {
       "id": 3198,
       "source": "France 24",
@@ -430,54 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
       "title_ru": "Белорусский Дед Мороз прокатился на танке в военно-историческом комплексе «Линия Сталина»",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3144,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Президент Кубы обещает «не сдаваться» на фоне усиления напряженности в отношениях с США",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3143,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-      "title_ru": "Онлайн-трансляция: «Хезболла» подтверждает гибель высокопоставленного командира в результате израильского удара под Бейрутом",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 07:42:50"
-    },
-    {
-      "id": 3142,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
-      "title_ru": "Проект строительства долины дата-центров мощностью 1 ГВт в Казахстане продвигается вперед, несмотря на проблемы, связанные с энергопотреблением и экологией",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 07:42:51"
-    },
-    {
-      "id": 3141,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 27 декабря 2026 г. – Утро",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 07:42:50"
-    },
-    {
-      "id": 3140,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "title_ru": "В результате российских ударов по Киеву погиб 1 человек и 13 получили ранения после окончания рождественского прекращения огня",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3139,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Украина: Зеленский предупреждает о масштабных российских ударах перед Новым годом",
       "status": "expired",
       "published_to_telegram_at": null
     }
