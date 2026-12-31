@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-30T22:23:57.741882+00:00",
+  "updated_at": "2026-12-31T02:59:03.961219+00:00",
   "posts": [
+    {
+      "id": 3207,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Индия создает комиссию по пересмотру избирательной карты страны",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3206,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Премьер-министр Франции заявил о «беспрецедентной» волне кибератак с использованием ИИ",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 02:59:03"
+    },
+    {
+      "id": 3205,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+      "title_ru": "Южноафриканцы выражают солидарность с Кубой после ударов США",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3204,
       "source": "France 24",
@@ -454,30 +478,6 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
       "title_ru": "По меньшей мере 31 полицейский получил ранения в ходе продолжающихся антиправительственных протестов в Израиле",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3147,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-      "title_ru": "ОБСЕ достигла соглашения о будущем председательстве после дипломатического тупика",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3146,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
-      "title_ru": "Последний выпуск новостей | 27 декабря 2026 г. – Полдень",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3145,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
-      "title_ru": "Белорусский Дед Мороз прокатился на танке в военно-историческом комплексе «Линия Сталина»",
       "status": "expired",
       "published_to_telegram_at": null
     }
