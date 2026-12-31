@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-31T18:05:14.277972+00:00",
+  "updated_at": "2026-12-31T23:28:04.123596+00:00",
   "posts": [
+    {
+      "id": 3224,
+      "source": "DW",
+      "source_url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+      "title_ru": "Пакистан: десятки человек погибли в результате нападения белуджских повстанцев на армейский пост",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 23:28:04"
+    },
+    {
+      "id": 3223,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+      "title_ru": "Франция закрывает сайт с удостоверениями личности и паспортами в качестве меры предосторожности после взломов",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3222,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+      "title_ru": "🔴 Следите за трансляцией: Макрон выступает с последним новогодним обращением в качестве президента Франции",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3221,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+      "title_ru": "Куба призывает к «уважительному» диалогу с США и размещает зенитные орудия в Гаване",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3220,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "title_ru": "Россия и Украина обменялись еще сотнями пленных в первый день новогоднего прекращения огня",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 23:28:03"
+    },
     {
       "id": 3219,
       "source": "France 24",
@@ -46,7 +86,7 @@
       "source": "Euronews",
       "source_url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening",
       "title_ru": "Последний выпуск новостей | 31 декабря 2026 г. – вечер",
-      "status": "pending",
+      "status": "expired",
       "published_to_telegram_at": null
     },
     {
@@ -440,46 +480,6 @@
       "title_ru": "Шейх Хасина направляется к границе с Бангладеш — сообщения СМИ",
       "status": "published",
       "published_to_telegram_at": "2026-12-28 02:57:45"
-    },
-    {
-      "id": 3164,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-      "title_ru": "Свергнутая премьер-министр Бангладеш Шейх Хасина планирует вернуться из изгнания, несмотря на смертный приговор",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3163,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-      "title_ru": "Американские законодатели предостерегают от военных действий на Кубе на фоне растущих опасений нападения",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 02:57:45"
-    },
-    {
-      "id": 3162,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Украина впервые нанесла удар по России отечественными баллистическими ракетами",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3161,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-      "title_ru": "🔴Студенческое движение Сербии объявляет о победе кандидата Радомира Саичича на президентских выборах",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 23:19:04"
-    },
-    {
-      "id": 3160,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-      "title_ru": "В результате российских ударов в Украине погибли по меньшей мере 12 человек, а соседние страны сообщили о вторжениях в воздушное пространство",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 23:19:04"
     }
   ]
 }
