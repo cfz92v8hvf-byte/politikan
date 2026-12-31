@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-31T10:32:58.313509+00:00",
+  "updated_at": "2026-12-31T18:05:14.277972+00:00",
   "posts": [
+    {
+      "id": 3219,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+      "title_ru": "Разведка США опровергает обоснование Трампа для ударов по Кубе",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3218,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+      "title_ru": "Шторм «Эрик» нарушит железнодорожное сообщение в ряде регионов Франции в первый день нового года",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3217,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
+      "title_ru": "Сенегальские вкусы придают изюминку новогодним сладостям",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 18:05:14"
+    },
+    {
+      "id": 3216,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
+      "title_ru": "От ареста Мадуро до протестов французских студентов: события, определившие 2026 год",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 18:05:13"
+    },
+    {
+      "id": 3215,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
+      "title_ru": "Почему Путин наконец признал, что российская крылатая ракета залетела на территорию НАТО",
+      "status": "published",
+      "published_to_telegram_at": "2026-12-31 18:05:13"
+    },
+    {
+      "id": 3214,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening",
+      "title_ru": "Последний выпуск новостей | 31 декабря 2026 г. – вечер",
+      "status": "pending",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3213,
       "source": "France 24",
@@ -432,54 +480,6 @@
       "title_ru": "В результате российских ударов в Украине погибли по меньшей мере 12 человек, а соседние страны сообщили о вторжениях в воздушное пространство",
       "status": "published",
       "published_to_telegram_at": "2026-12-27 23:19:04"
-    },
-    {
-      "id": 3159,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-      "title_ru": "Трамп заявляет, что не подпишет законопроект об ужесточении ограничений на экспорт чипов для ИИ",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 23:19:03"
-    },
-    {
-      "id": 3158,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-      "title_ru": "Судан объявил Эфиопию «государством-агрессором» в связи с предполагаемыми трансграничными нападениями",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3157,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-      "title_ru": "Трамп планирует запретить денежные переводы из США в Сомали из-за предполагаемых связей с терроризмом",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 23:19:04"
-    },
-    {
-      "id": 3156,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-      "title_ru": "Дом де Голля во Франции признан историческим памятником",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3155,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-      "title_ru": "Хасине грозит арест со стороны правительства Бангладеш",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3154,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-      "title_ru": "Студенческое движение, меняющее Сербию изнутри",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-27 19:36:39"
     }
   ]
 }
