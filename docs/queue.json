@@ -1,6 +1,54 @@
 {
-  "updated_at": "2027-01-01T03:57:42.317389+00:00",
+  "updated_at": "2027-01-01T12:34:07.053189+00:00",
   "posts": [
+    {
+      "id": 3230,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+      "title_ru": "Комиссия по планированию США одобрила проект поля для гольфа Трампа в Вашингтоне, несмотря на протесты общественности",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3229,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
+      "title_ru": "Толпы людей заполняют Таймс-сквер, когда Нью-Йорк встречает 2027 год спуском шара",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3228,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+      "title_ru": "Рауль Кастро заявил, что Куба может «преодолеть все препятствия». Это его первое выступление после нападения США.",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3227,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+      "title_ru": "Россия и Украина обменялись 700 военнопленными в рамках новогоднего перемирия",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3226,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday",
+      "title_ru": "Последний выпуск новостей | 1 января 2027 г. – Полдень",
+      "status": "published",
+      "published_to_telegram_at": "2027-01-01 12:34:06"
+    },
+    {
+      "id": 3225,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+      "title_ru": "В новогоднюю ночь в Иране произошли загадочные взрывы, а Трамп обвинил Тегеран в «неподобающем поведении»",
+      "status": "published",
+      "published_to_telegram_at": "2027-01-01 12:34:06"
+    },
     {
       "id": 3224,
       "source": "DW",
@@ -432,54 +480,6 @@
       "title_ru": "Забастовки в гаванском порту: Трамп говорит об «освобождении Кубы»",
       "status": "published",
       "published_to_telegram_at": "2026-12-28 11:09:52"
-    },
-    {
-      "id": 3170,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-      "title_ru": "Удары США по Кубе: ответит ли Гавана военным путем?",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 11:09:52"
-    },
-    {
-      "id": 3169,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-      "title_ru": "Поддержанный студентами профессор Радомир Саичич побеждает на президентских выборах в Сербии",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 11:09:51"
-    },
-    {
-      "id": 3168,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-      "title_ru": "Бангладеш: кто такая Шейх Хасина, бывший премьер-министр, которой запретили вернуться в свою страну?",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 11:09:50"
-    },
-    {
-      "id": 3167,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
-      "title_ru": "Последний выпуск новостей | 28 декабря 2026 г. – Утро",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3166,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
-      "title_ru": "Трамп заявил, что США нанесли «точечный» удар по Кубе",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3165,
-      "source": "DW",
-      "source_url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
-      "title_ru": "Шейх Хасина направляется к границе с Бангладеш — сообщения СМИ",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 02:57:45"
     }
   ]
 }
