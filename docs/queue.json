@@ -1,6 +1,54 @@
 {
-  "updated_at": "2027-01-01T12:34:07.053189+00:00",
+  "updated_at": "2027-01-01T20:26:15.415208+00:00",
   "posts": [
+    {
+      "id": 3236,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+      "title_ru": "Трамп обостряет торговую войну с Канадой из-за тарифов на автомобили",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3235,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "title_ru": "Выжившие и потерявшие близких отмечают годовщину смертельного пожара в баре в Кран-Монтане",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3234,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+      "title_ru": "Макрон выступил с последним новогодним обращением перед уходом с поста весной этого года",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3233,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+      "title_ru": "В Великобритании вступил в силу закон о «поколении, свободном от курения»",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3232,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "title_ru": "Россия и Украина обвиняют друг друга в нарушении режима прекращения огня",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
+    {
+      "id": 3231,
+      "source": "Euronews",
+      "source_url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening",
+      "title_ru": "Последний выпуск новостей | 1 января 2027 г. – Вечер",
+      "status": "expired",
+      "published_to_telegram_at": null
+    },
     {
       "id": 3230,
       "source": "Euronews",
@@ -432,54 +480,6 @@
       "title_ru": "ЕС призывает Трампа проявлять сдержанность после ударов США по Кубе",
       "status": "expired",
       "published_to_telegram_at": null
-    },
-    {
-      "id": 3176,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening",
-      "title_ru": "Последний выпуск новостей | 28 декабря 2026 г. – Вечер",
-      "status": "expired",
-      "published_to_telegram_at": null
-    },
-    {
-      "id": 3175,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
-      "title_ru": "Камерун: число погибших в давке перед концертом французской звезды рэпа возросло до 21 человека",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 21:33:51"
-    },
-    {
-      "id": 3174,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-      "title_ru": "В Риме и Берлине вспыхнули протесты против американских ударов по Кубе",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 21:33:50"
-    },
-    {
-      "id": 3173,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
-      "title_ru": "11-этажное здание обрушилось на оживленную автомагистраль в Стамбуле",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 21:33:50"
-    },
-    {
-      "id": 3172,
-      "source": "Euronews",
-      "source_url": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel",
-      "title_ru": "Кашмир пострадал от самого сильного снегопада за последнее десятилетие, что привело к нарушению движения транспорта",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 21:33:50"
-    },
-    {
-      "id": 3171,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
-      "title_ru": "Забастовки в гаванском порту: Трамп говорит об «освобождении Кубы»",
-      "status": "published",
-      "published_to_telegram_at": "2026-12-28 11:09:52"
     }
   ]
 }
